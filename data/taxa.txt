@@ -1,0 +1,127 @@
+# 国|代号|中文名|COL 名@阶元|MeSH|NCBI 名|其中另列的
+细菌|proteo|假单胞菌门|Pseudomonadota@PHYLUM|Proteobacteria|Pseudomonadota|ecoli
+细菌|ecoli|大肠杆菌|Escherichia coli@SPECIES|Escherichia coli|Escherichia coli|
+细菌|bacil|芽孢杆菌门|Bacillota@PHYLUM|Firmicutes|Bacillota|
+细菌|actino|放线菌门|Actinomycetota@PHYLUM|Actinobacteria|Actinomycetota|
+细菌|bactero|拟杆菌门|Bacteroidota@PHYLUM|Bacteroidetes|Bacteroidota|
+细菌|cyano|蓝细菌|Cyanobacteriota/Cyanobacteria@PHYLUM|Cyanobacteria|Cyanobacteriota|
+细菌|bacteria|全部细菌|Bacteria@DOMAIN/KINGDOM|Bacteria|Bacteria|proteo,ecoli,bacil,actino,bactero,cyano
+古菌|eury|甲烷菌等|Methanobacteriota/Euryarchaeota@PHYLUM|Euryarchaeota|Methanobacteriati|
+古菌|archaea|全部古菌|Archaea@DOMAIN/KINGDOM|Archaea|Archaea|eury
+病毒|virus|病毒|Viruses@DOMAIN/UNRANKED|Viruses|Viruses|
+原生生物|diatom|硅藻|Bacillariophyta@PHYLUM/CLASS|Diatoms|Bacillariophyta|
+原生生物|phaeo|褐藻|Phaeophyceae@CLASS|Phaeophyceae|Phaeophyceae|
+原生生物|dino|甲藻|Dinophyceae@CLASS|Dinoflagellida|Dinophyceae|
+原生生物|cilio|纤毛虫|Ciliophora@PHYLUM|Ciliophora|Ciliophora|
+原生生物|apico|疟原虫等|Apicomplexa/Miozoa@PHYLUM|Apicomplexa|Apicomplexa|
+原生生物|foram|有孔虫|Foraminifera@PHYLUM|Foraminifera|Foraminifera|
+原生生物|radio|放射虫|Radiozoa@PHYLUM|Rhizaria|Polycystinea|
+原生生物|amoeb|变形虫与黏菌|Amoebozoa@PHYLUM|Amoebozoa|Amoebozoa|
+原生生物|euglen|锥虫与眼虫|Euglenozoa@PHYLUM|Euglenozoa|Euglenozoa|
+原生生物|oomyc|卵菌|Oomycota@PHYLUM|Oomycetes|Oomycota|
+原生生物|rhodo|红藻|Rhodophyta@PHYLUM|Rhodophyta|Rhodophyta|
+真菌|yeast|酿酒酵母|Saccharomyces cerevisiae@SPECIES|Saccharomyces cerevisiae|Saccharomyces cerevisiae|
+真菌|asco|子囊菌|Ascomycota@PHYLUM|Ascomycota|Ascomycota|yeast
+真菌|basid|担子菌|Basidiomycota@PHYLUM|Basidiomycota|Basidiomycota|
+真菌|microsp|微孢子虫|Microsporidia@PHYLUM|Microsporidia|Microsporidia|
+真菌|fungi|全部真菌|Fungi@KINGDOM|Fungi|Fungi|yeast,asco,basid,microsp
+植物|chloro|绿藻|Chlorophyta@PHYLUM|Chlorophyta|Chlorophyta|
+植物|moss|苔藓|Bryophyta@PHYLUM|Bryophyta|Bryophyta|
+植物|liver|地钱|Marchantiophyta@PHYLUM|Hepatophyta|Marchantiophyta|
+植物|fern|蕨类|Polypodiopsida@CLASS|Ferns|Polypodiopsida|
+植物|lyco|石松|Lycopodiopsida@CLASS|Lycopodiaceae|Lycopodiopsida|
+植物|conifer|松柏|Pinopsida@CLASS|Tracheophyta|Pinopsida|
+植物|aster|菊科|Asteraceae@FAMILY|Asteraceae|Asteraceae|
+植物|orchid|兰科|Orchidaceae@FAMILY|Orchidaceae|Orchidaceae|
+植物|legume|豆科|Fabaceae@FAMILY|Fabaceae|Fabaceae|
+植物|rubia|茜草科|Rubiaceae@FAMILY|Rubiaceae|Rubiaceae|
+植物|grass|禾本科|Poaceae@FAMILY|Poaceae|Poaceae|
+植物|mint|唇形科|Lamiaceae@FAMILY|Lamiaceae|Lamiaceae|
+植物|spurge|大戟科|Euphorbiaceae@FAMILY|Euphorbiaceae|Euphorbiaceae|
+植物|rose|蔷薇科|Rosaceae@FAMILY|Rosaceae|Rosaceae|
+植物|arab|拟南芥|Arabidopsis thaliana@SPECIES|Arabidopsis|Arabidopsis thaliana|
+植物|brass|十字花科|Brassicaceae@FAMILY|Brassicaceae|Brassicaceae|arab
+植物|solan|茄科|Solanaceae@FAMILY|Solanaceae|Solanaceae|
+植物|palm|棕榈科|Arecaceae@FAMILY|Arecaceae|Arecaceae|
+植物|flower|全部有花植物|Magnoliopsida@CLASS|Magnoliopsida|Magnoliopsida|aster,orchid,legume,rubia,grass,mint,spurge,rose,arab,brass,solan,palm
+海绵与刺胞|porif|海绵|Porifera@PHYLUM|Porifera|Porifera|
+海绵与刺胞|antho|珊瑚与海葵|Anthozoa@CLASS|Anthozoa|Anthozoa|
+海绵与刺胞|hydro|水螅与水母|Hydrozoa@CLASS|Hydrozoa|Hydrozoa|
+海绵与刺胞|scypho|钵水母|Scyphozoa@CLASS|Scyphozoa|Scyphozoa|
+海绵与刺胞|cteno|栉水母|Ctenophora@PHYLUM|Ctenophora|Ctenophora|
+蠕虫|platy|扁形虫|Platyhelminthes@PHYLUM|Platyhelminths|Platyhelminthes|
+蠕虫|elegans|秀丽线虫|Caenorhabditis elegans@SPECIES|Caenorhabditis elegans|Caenorhabditis elegans|
+蠕虫|nemat|线虫|Nematoda@PHYLUM|Nematoda|Nematoda|elegans
+蠕虫|annel|蚯蚓与沙蚕|Annelida@PHYLUM|Annelida|Annelida|
+蠕虫|rotif|轮虫|Rotifera@PHYLUM|Rotifera|Rotifera|
+蠕虫|bryoz|苔藓虫|Bryozoa@PHYLUM|Bryozoa|Bryozoa|
+蠕虫|tardi|水熊虫|Tardigrada@PHYLUM|Tardigrada|Tardigrada|
+软体|gastro|螺与蜗牛|Gastropoda@CLASS|Gastropoda|Gastropoda|
+软体|bival|贝|Bivalvia@CLASS|Bivalvia|Bivalvia|
+软体|cephal|章鱼与乌贼|Cephalopoda@CLASS|Cephalopoda|Cephalopoda|
+软体|mollus|全部软体|Mollusca@PHYLUM|Mollusca|Mollusca|gastro,bival,cephal
+昆虫|coleo|甲虫|Coleoptera@ORDER|Coleoptera|Coleoptera|
+昆虫|lepid|蝴蝶与蛾|Lepidoptera@ORDER|Lepidoptera|Lepidoptera|
+昆虫|ants|蚂蚁|Formicidae@FAMILY|Ants|Formicidae|
+昆虫|bees|蜜蜂等|Apoidea@SUPERFAMILY|Bees|Apoidea|
+昆虫|hymen|蜂类|Hymenoptera@ORDER|Hymenoptera|Hymenoptera|ants,bees
+昆虫|droso|果蝇|Drosophilidae@FAMILY|Drosophilidae|Drosophilidae|
+昆虫|mosq|蚊子|Culicidae@FAMILY|Culicidae|Culicidae|
+昆虫|dipt|蝇与虻|Diptera@ORDER|Diptera|Diptera|droso,mosq
+昆虫|hemip|蝉与蝽|Hemiptera@ORDER|Hemiptera|Hemiptera|
+昆虫|ortho|蝗虫与蟋蟀|Orthoptera@ORDER|Orthoptera|Orthoptera|
+昆虫|odon|蜻蜓|Odonata@ORDER|Odonata|Odonata|
+昆虫|blatt|蟑螂与白蚁|Blattodea@ORDER|Dictyoptera|Blattodea|
+昆虫|insect|全部昆虫|Insecta@CLASS|Insecta|Insecta|coleo,lepid,ants,bees,hymen,droso,mosq,dipt,hemip,ortho,odon,blatt
+其他节肢|spider|蜘蛛|Araneae@ORDER|Spiders|Araneae|
+其他节肢|acari|蜱与螨|Acari@SUBCLASS|Acari|Acari|
+其他节肢|scorp|蝎子|Scorpiones@ORDER|Scorpions|Scorpiones|
+其他节肢|arach|全部蛛形|Arachnida@CLASS|Arachnida|Arachnida|spider,acari,scorp
+其他节肢|decap|虾与蟹|Decapoda@ORDER|Decapoda|Decapoda|
+其他节肢|copep|桡足类|Copepoda@CLASS/SUBCLASS|Copepoda|Copepoda|
+其他节肢|crust|全部甲壳|Crustacea@SUBPHYLUM|Crustacea|Crustacea|decap,copep
+其他节肢|myria|蜈蚣与马陆|Myriapoda@SUBPHYLUM|Myriapoda|Myriapoda|
+其他节肢|arthro|全部节肢|Arthropoda@PHYLUM|Arthropods|Arthropoda|
+棘皮与近亲|echin|海胆与海参|Echinodermata@PHYLUM|Echinodermata|Echinodermata|
+棘皮与近亲|tunic|海鞘|Ascidiacea@CLASS|Urochordata|Tunicata|
+鱼|shark|鲨与鳐|Elasmobranchii@CLASS/SUBCLASS|Elasmobranchii|Elasmobranchii|
+鱼|zebra|斑马鱼|Danio rerio@SPECIES|Zebrafish|Danio rerio|
+鱼|cypri|鲤形目|Cypriniformes@ORDER|Cypriniformes|Cypriniformes|zebra
+鱼|catf|鲇形目|Siluriformes@ORDER|Catfishes|Siluriformes|
+鱼|salmo|鲑鳟|Salmoniformes@ORDER|Salmonidae|Salmoniformes|
+鱼|bony|全部硬骨鱼|Actinopterygii/Actinopteri/Teleostei@CLASS|Fishes|Actinopterygii|shark,zebra,cypri,catf,salmo
+两栖|xeno|爪蟾|Xenopus@GENUS|Xenopus|Xenopus|
+两栖|frog|蛙|Anura@ORDER|Anura|Anura|xeno
+两栖|salam|蝾螈|Caudata@ORDER|Urodela|Caudata|
+两栖|caec|蚓螈|Gymnophiona@ORDER|Gymnophiona|Gymnophiona|
+爬行|lizard|蜥蜴|Lacertilia/Sauria@SUBORDER|Lizards|Lepidosauria|
+爬行|snake|蛇|Serpentes@SUBORDER/INFRAORDER|Snakes|Serpentes|
+爬行|squam|有鳞目|Squamata@ORDER|Squamata|Squamata|snake
+爬行|turtle|龟|Testudines@ORDER|Turtles|Testudines|
+爬行|croc|鳄|Crocodylia@ORDER|Alligators and Crocodiles|Crocodylia|
+鸟|passer|雀形目|Passeriformes@ORDER|Passeriformes|Passeriformes|
+鸟|chick|鸡|Gallus gallus@SPECIES|Chickens|Gallus gallus|
+鸟|galli|鸡形目|Galliformes@ORDER|Galliformes|Galliformes|chick
+鸟|anser|鸭与雁|Anseriformes@ORDER|Anseriformes|Anseriformes|
+鸟|parrot|鹦鹉|Psittaciformes@ORDER|Psittaciformes|Psittaciformes|
+鸟|shore|鸻鹬与鸥|Charadriiformes@ORDER|Charadriiformes|Charadriiformes|
+鸟|bird|全部鸟|Aves@CLASS|Birds|Aves|passer,chick,galli,anser,parrot,shore
+哺乳|mouse|小鼠|Mus musculus@SPECIES|Mice|Mus musculus|
+哺乳|rat|大鼠|Rattus norvegicus@SPECIES|Rats|Rattus norvegicus|
+哺乳|rodent|啮齿目|Rodentia@ORDER|Rodentia|Rodentia|mouse,rat
+哺乳|bat|蝙蝠|Chiroptera@ORDER|Chiroptera|Chiroptera|
+哺乳|human|人|Homo sapiens@SPECIES|Humans|Homo sapiens|
+哺乳|primate|灵长目|Primates@ORDER|Primates|Primates|human
+哺乳|dog|狗|Canis lupus familiaris@SUBSPECIES|Dogs|Canis lupus familiaris|
+哺乳|cat|猫|Felis catus@SPECIES|Cats|Felis catus|
+哺乳|carni|食肉目|Carnivora@ORDER|Carnivora|Carnivora|dog,cat
+哺乳|cattle|牛|Bos taurus@SPECIES|Cattle|Bos taurus|
+哺乳|pig|猪|Sus scrofa@SPECIES|Swine|Sus scrofa|
+哺乳|sheep|绵羊|Ovis aries@SPECIES|Sheep|Ovis aries|
+哺乳|whale|鲸|Cetacea@INFRAORDER/ORDER|Cetacea|Cetacea|
+哺乳|artio|偶蹄目|Artiodactyla@ORDER|Artiodactyla|Artiodactyla|cattle,pig,sheep,whale
+哺乳|horse|马等奇蹄目|Perissodactyla@ORDER|Perissodactyla|Perissodactyla|
+哺乳|rabbit|兔|Lagomorpha@ORDER|Lagomorpha|Lagomorpha|
+哺乳|marsu|有袋类|Diprotodontia@ORDER|Marsupialia|Metatheria|
+哺乳|eleph|象|Proboscidea@ORDER|Elephants|Proboscidea|
+哺乳|mammal|全部哺乳|Mammalia@CLASS|Mammals|Mammalia|
