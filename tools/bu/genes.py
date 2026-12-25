@@ -15,22 +15,32 @@ with gzip.open('g2p.gz','rt') as f:
         if t=='9606': P[int(b)].append(int(a))
 print(len(P),'篇论文')
 ids=sorted(P);Y={}
-for i in range(0,len(ids),900):
-    q=ids[i:i+900]
-    try: r=get('https://icite.od.nih.gov/api/pubs?fl=pmid,year&limit=1000&pmids='+','.join(map(str,q)))
-    except Exception as e: print('漏',i,e);continue
-    for x in r['data']: Y[int(x['pmid'])]=int(x['year'])
-    if i%90000==0: print(i,len(Y),flush=True)
-    time.sleep(.1)
-miss=[p for p in ids if p not in Y];print('没有年份的',len(miss))
+# 论文的年份：按月向 PubMed 要“和基因有联系、讲人的”编号，一次最多一万条，多了再按收录日期切开
 from common import eu
-for i in range(0,min(len(miss),60000),200):
-    try: r=eu('esummary',db='pubmed',id=','.join(map(str,miss[i:i+200])))['result']
-    except Exception as e: print('漏',e);continue
-    for k in r.get('uids',[]):
-        d=r[k].get('pubdate','')[:4]
-        if d.isdigit(): Y[int(k)]=int(d)
-print('最后没有年份',len([p for p in ids if p not in Y]))
+def ask(term):
+    r=eu('esearch',db='pubmed',term=term,retmax=9999)['esearchresult'];return int(r['count']),[int(x) for x in r['idlist']]
+def grab(y,lo,hi,extra=''):
+    t=f'"pubmed gene"[Filter] AND humans[mesh] AND {lo}:{hi}[pdat]{extra}';c,L=ask(t)
+    if c<=9999: 
+        for i in L: Y.setdefault(i,y)
+        return c
+    n=0;q=[(y-3,1,y-1,12)]+[(y,m,y,m) for m in range(1,13)]+[(y+1,1,y+6,12)]
+    for a,m1,b,m2 in q:
+        c,L=ask(t+f' AND {a}/{m1:02d}:{b}/{m2:02d}[edat]');n+=len(L)
+        for i in L: Y.setdefault(i,y)
+    return n
+for y in range(1950,1980): grab(y,y,y)
+for y in range(1980,2027):
+    n=sum(grab(y,f'{y}/{m:02d}',f'{y}/{m:02d}') for m in range(1,13));print(y,n,len(Y),flush=True)
+print('直接查到',len([p for p in ids if p in Y]),'/',len(ids))
+# 没标“人”的（多是最近两年、还没编目的）：编号大体按时间排，取前后各 15 个已知编号的中位数
+import bisect,statistics
+known=sorted(p for p in ids if p in Y);ky=[Y[p] for p in known];est=0
+for p in ids:
+    if p not in Y:
+        i=bisect.bisect(known,p);w=ky[max(0,i-15):i+15]
+        if w: Y[p]=int(statistics.median(w));est+=1
+print('按编号估的',est)
 import pickle
 # 每基因每年：篇数、分摊篇数；多于 50 个基因的论文不算（大规模筛查）
 N=collections.defaultdict(lambda:collections.defaultdict(lambda:[0,0.0]));big=0;hist=collections.Counter()

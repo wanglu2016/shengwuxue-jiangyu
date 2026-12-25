@@ -1,15 +1,13 @@
 name: 取数
 on:
   workflow_dispatch:
-  push:
-    paths: ['tools/fetch/**', 'data/taxa.txt', '.github/workflows/fetch.yml']
 permissions: { contents: write }
 concurrency: { group: fetch, cancel-in-progress: true }
 jobs:
   get:
     runs-on: ubuntu-latest
     timeout-minutes: 180
-    strategy: { fail-fast: false, matrix: { s: [genes, taxa, pbdb, phylopic] } }
+    strategy: { fail-fast: false, matrix: { s: [taxa, pbdb, phylopic] } }
     steps:
       - uses: actions/checkout@v4
       - run: PYTHONPATH=tools/fetch python3 tools/fetch/${{ matrix.s }}.py
