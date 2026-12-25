@@ -1,6 +1,6 @@
 # 怎样从头做一遍
 
-**1 取数。** 在 GitHub 上手动运行“取数”工作流（`.github/workflows/qushu.yml`），八个脚本在 `tools/qushu/`，结果各存到一个 `raw-*` 分支。把它们克隆到同一个目录下，目录名去掉 `raw-`，下面叫它 `<raw>`。
+**1 取数。** 2026 年 12 月 25 日取的一份，已经存在本仓库的八个 `raw-*` 分支上，可以直接用。想取新的，就在 GitHub 上手动运行“取数”工作流（`.github/workflows/qushu.yml`），八个脚本在 `tools/qushu/`，结果会盖掉原来的分支。把它们克隆到同一个目录下，目录名去掉 `raw-`，下面叫它 `<raw>`。
 
 ```
 for k in taxa taxa2 genes loc pbdb clades phylopic pic; do
