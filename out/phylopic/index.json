@@ -1,0 +1,703 @@
+{
+"decap": [
+{
+"f": "decap-0.svg",
+"node": "Brachyura",
+"uuid": "035b0041-ec5b-4a9c-ac8e-5a3cc3ee02a1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Joanna Wolfe",
+"specific": "Eoprosopon klugi",
+"n": 10445
+},
+{
+"f": "decap-1.svg",
+"node": "Brachyura",
+"uuid": "c80c9f0a-4370-404c-8716-38a684d52239",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "H. Filhol (vectorized by T. Michael Keesey)",
+"specific": "Dicranodromia mahieuxii",
+"n": 24309
+},
+{
+"f": "decap-2.svg",
+"node": "Brachyura",
+"uuid": "7e290615-e253-4b0b-907e-cf1d9364f9ad",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kurtis Wothe and Giovanna Sainz",
+"specific": "Bythograea",
+"n": 18795
+},
+{
+"f": "decap-3.svg",
+"node": "Brachyura",
+"uuid": "96523a56-068b-436f-a44f-ebf05605e700",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Alexandra Hahn",
+"specific": "Carcinus maenas",
+"n": 9291
+},
+{
+"f": "decap-4.svg",
+"node": "Brachyura",
+"uuid": "9958579e-5e63-4b7c-8e76-9b1a92d7f7ca",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mario Quevedo",
+"specific": "Carcinus maenas",
+"n": 13563
+}
+],
+"crust": [
+{
+"f": "crust-0.svg",
+"node": "Euphausiacea",
+"uuid": "44a3628d-aafd-45cc-97a6-1cb74bd43dec",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Steven Haddock • Jellywatch.org",
+"specific": "Euphausia pacifica",
+"n": 27374
+}
+],
+"conifer": [
+{
+"f": "conifer-0.svg",
+"node": "Pinus",
+"uuid": "c6f657ff-9224-4943-9f05-215d3a10dbff",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Pinus pinaster",
+"n": 87744
+},
+{
+"f": "conifer-1.svg",
+"node": "Pinus",
+"uuid": "dbbc728a-87d2-4f3c-a2ab-6a0cbfbf9e80",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Carlos Galaz-Samaniego",
+"specific": "Pinus strobiformis",
+"n": 37052
+}
+],
+"liver": [
+{
+"f": "liver-0.svg",
+"node": "Marchantia",
+"uuid": "18488552-5276-4249-875a-6ef9f5c40200",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Marchantia polymorpha",
+"n": 14536
+},
+{
+"f": "liver-1.svg",
+"node": "Marchantia",
+"uuid": "4de6d5a6-bae9-432a-bb39-546791224857",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Marchantia polymorpha",
+"n": 15865
+}
+],
+"octo": [
+{
+"f": "octo-0.svg",
+"node": "Octopoda",
+"uuid": "3b759cb5-692f-4b7f-a1e2-44ceb6b06b57",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "A. E. Verrill",
+"specific": "Stauroteuthis syrtensis",
+"n": 5793
+},
+{
+"f": "octo-1.svg",
+"node": "Octopoda",
+"uuid": "5e3bc50a-adc0-49f3-a531-b9b31e764a50",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Ewald Rübsamen",
+"specific": "Cirrothauma murrayi",
+"n": 10942
+},
+{
+"f": "octo-2.svg",
+"node": "Octopoda",
+"uuid": "31f5c980-df5b-44dd-971a-bc2376640e62",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Haliphron atlanticus",
+"n": 4585
+},
+{
+"f": "octo-3.svg",
+"node": "Octopoda",
+"uuid": "4ddc3616-7d3c-4542-96c9-f6a9f817435e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Opisthoteuthis californiana",
+"n": 4857
+},
+{
+"f": "octo-4.svg",
+"node": "Octopoda",
+"uuid": "a00bc736-e96e-446b-9494-004a6345ebcd",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Graneledone verrucosa",
+"n": 12263
+}
+],
+"rhodo": [
+{
+"f": "rhodo-0.svg",
+"node": "Florideophyceae",
+"uuid": "a81a7006-2c87-4187-b9af-03b583ba76c3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Ahnfeltia plicata",
+"n": 71422
+},
+{
+"f": "rhodo-1.svg",
+"node": "Florideophyceae",
+"uuid": "319f46d2-c4f3-40f9-83b5-56da837f3fc3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Furcellaria fastigiata",
+"n": 21521
+},
+{
+"f": "rhodo-2.svg",
+"node": "Florideophyceae",
+"uuid": "6a3bd364-ea78-4f1a-be98-0fe18e022b4e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Helminthocladia purpurea",
+"n": 20770
+}
+],
+"asco": [
+{
+"f": "asco-0.svg",
+"node": "Pezizomycotina",
+"uuid": "f96b5420-8b52-4b2e-aa79-9bb16d25adca",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Eurotiomycetes",
+"n": 11971
+},
+{
+"f": "asco-1.svg",
+"node": "Pezizomycotina",
+"uuid": "44f455da-febf-4b68-b62d-3ec79318481a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Gyromitra esculenta",
+"n": 4923
+},
+{
+"f": "asco-2.svg",
+"node": "Pezizomycotina",
+"uuid": "84bafe7b-2fa5-4b73-83c2-ec22ac30d673",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Lecanoromycetes",
+"n": 82536
+},
+{
+"f": "asco-3.svg",
+"node": "Pezizomycotina",
+"uuid": "a208bba4-f4bf-4810-bcc9-c5868836fc76",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Wouter Koch",
+"specific": "Hypogymnia physodes",
+"n": 10420
+}
+],
+"legume": [
+{
+"f": "legume-0.svg",
+"node": "Trifolium",
+"uuid": "4a86bfd2-2a14-4439-b70e-123a5b90f2ff",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Trifolium repens",
+"n": 6944
+}
+],
+"rose": [
+{
+"f": "rose-0.svg",
+"node": "Malus",
+"uuid": "7d0974be-1e74-45a0-b249-52bb6360e666",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Malus pumila",
+"n": 6674
+},
+{
+"f": "rose-1.svg",
+"node": "Malus",
+"uuid": "d59b3e54-faa6-4c5c-9450-0c9d20db7cbd",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Malus pumila",
+"n": 1729
+}
+],
+"grass": [
+{
+"f": "grass-0.svg",
+"node": "Triticum",
+"uuid": "97dba9dc-2e33-4a8c-a961-52e8e7f5e6f7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Triticum aestivum aestivum",
+"n": 4775
+}
+],
+"mint": [
+{
+"f": "mint-0.svg",
+"node": "Lamiaceae",
+"uuid": "a57a6769-11b1-45fe-8892-1020592add69",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Premna",
+"n": 10493
+}
+],
+"spurge": [
+{
+"f": "spurge-0.svg",
+"node": "Euphorbiaceae",
+"uuid": "0953dd54-b97b-4cfd-8944-bb3f45f93466",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Mallotus miquelianus",
+"n": 1406
+},
+{
+"f": "spurge-1.svg",
+"node": "Euphorbiaceae",
+"uuid": "0b91ad29-b288-4561-a060-892029aa94be",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Juan Sebastian Sánchez Ferro",
+"specific": "Manihot esculenta",
+"n": 4261
+},
+{
+"f": "spurge-2.svg",
+"node": "Euphorbiaceae",
+"uuid": "da8190d1-266f-4eeb-8fcd-674790e63c7c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Juan Sebastian Sánchez Ferro",
+"specific": "Manihot esculenta",
+"n": 4114
+},
+{
+"f": "spurge-3.svg",
+"node": "Euphorbiaceae",
+"uuid": "d939b5d5-8a68-42a2-9d4e-d75ae19288fa",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Pablo Castro Sánchez-Bermejo",
+"specific": "Triadica sebifera",
+"n": 1983
+},
+{
+"f": "spurge-4.svg",
+"node": "Euphorbiaceae",
+"uuid": "4b64f5f5-4744-4c12-856a-d10bf13e0ad5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Euphorbia alcicornis",
+"n": 6984
+}
+],
+"rubia": [
+{
+"f": "rubia-0.svg",
+"node": "Coffea",
+"uuid": "179e6f18-e642-485f-af85-429ae8236e5b",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Coffea arabica",
+"n": 1464
+},
+{
+"f": "rubia-1.svg",
+"node": "Coffea",
+"uuid": "c2c6dc22-04e1-41f2-8137-2b995ef1d8ab",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Coffea alleizettei",
+"n": 9655
+},
+{
+"f": "rubia-2.svg",
+"node": "Coffea",
+"uuid": "d792cf69-7fa9-4340-a8a4-20102b09ab25",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Coffea arabica",
+"n": 16001
+},
+{
+"f": "rubia-3.svg",
+"node": "Coffea",
+"uuid": "d8482278-9286-4b60-b935-61041f66557f",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Coffea arabica",
+"n": 3971
+}
+],
+"flower": [
+{
+"f": "flower-0.svg",
+"node": "Quercus",
+"uuid": "43afe2df-ab6c-47e6-a105-c0a82b8af1c5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Quercus robur",
+"n": 9303
+},
+{
+"f": "flower-1.svg",
+"node": "Quercus",
+"uuid": "1b3c01f5-fb9c-4315-92e6-d2a6f9f29936",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Quercus",
+"n": 2378
+},
+{
+"f": "flower-2.svg",
+"node": "Quercus",
+"uuid": "36b044cf-4958-4c84-9fae-4634444af874",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Quercus robur",
+"n": 75228
+}
+],
+"arach": [
+{
+"f": "arach-0.svg",
+"node": "Opiliones",
+"uuid": "0400219e-04c8-45ae-88f1-e2505fd7aaa5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Wouter Koch",
+"specific": "Mitopus morio",
+"n": 6656
+},
+{
+"f": "arach-1.svg",
+"node": "Opiliones",
+"uuid": "05aa1876-bf3a-4c00-b286-1c8178f9c6c9",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Phalangium opilio",
+"n": 3427
+},
+{
+"f": "arach-2.svg",
+"node": "Opiliones",
+"uuid": "08a8bc67-47d7-489e-836a-86d9e41e2062",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "S. E. Thorpe",
+"specific": "Cyphophthalmi",
+"n": 12026
+},
+{
+"f": "arach-3.svg",
+"node": "Opiliones",
+"uuid": "13f12fd9-5070-4496-a0ed-70443cb7cf41",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Gemma Martínez-Redondo",
+"specific": "Palpatores",
+"n": 5824
+},
+{
+"f": "arach-4.svg",
+"node": "Opiliones",
+"uuid": "665a936f-f532-4b15-8ba5-93af3fdd6ff5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Shyamal",
+"specific": "Phalangium rudipalpe",
+"n": 14145
+}
+],
+"insect": [
+{
+"f": "insect-0.svg",
+"node": "Mantodea",
+"uuid": "21b1e81d-52bf-44de-aba7-79adff1ae7f0",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Mantoida nitida",
+"n": 6063
+},
+{
+"f": "insect-1.svg",
+"node": "Mantodea",
+"uuid": "b673278f-6d7c-4721-8a6e-dd727c1e3bf2",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Mantoida nitida",
+"n": 7593
+},
+{
+"f": "insect-2.svg",
+"node": "Mantodea",
+"uuid": "d418c479-c9f7-4f1a-a067-20a0e0d66fc6",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Bantia fusca",
+"n": 46055
+},
+{
+"f": "insect-3.svg",
+"node": "Mantodea",
+"uuid": "82d25fc4-700f-4aa9-8e02-7038f89f9a1b",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Amorphoscelis elegans",
+"n": 11021
+},
+{
+"f": "insect-4.svg",
+"node": "Mantodea",
+"uuid": "ff7362c9-a1f7-4748-9a61-aede3b4eca29",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Amorphoscelis elegans",
+"n": 11920
+}
+],
+"antho": [
+{
+"f": "antho-0.svg",
+"node": "Acropora",
+"uuid": "f6a243aa-5cb1-41a2-a52c-c8d4c4300104",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Acropora florida",
+"n": 16385
+}
+],
+"penguin": [
+{
+"f": "penguin-0.svg",
+"node": "Spheniscidae",
+"uuid": "21c50828-58d8-42df-9219-2c1b0fb57c99",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Aptenodytes patagonicus",
+"n": 4345
+},
+{
+"f": "penguin-1.svg",
+"node": "Spheniscidae",
+"uuid": "4c20cc68-1acd-4c5a-adfe-86a61609748b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Alexandre Vong",
+"specific": "Aptenodytes patagonicus",
+"n": 2731
+},
+{
+"f": "penguin-2.svg",
+"node": "Spheniscidae",
+"uuid": "f2e02022-2700-484d-a66d-b2a900030371",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Aptenodytes forsteri",
+"n": 3841
+},
+{
+"f": "penguin-3.svg",
+"node": "Spheniscidae",
+"uuid": "86334821-42ec-4da1-bb9d-53f3d6941c77",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Alexandre Vong",
+"specific": "Pygoscelis papua",
+"n": 4232
+},
+{
+"f": "penguin-4.svg",
+"node": "Spheniscidae",
+"uuid": "8bcb272d-05d9-4fa2-82ed-8c00f87d9924",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Pygoscelis adeliae",
+"n": 4275
+}
+],
+"goat": [
+{
+"f": "goat-0.svg",
+"node": "Capra",
+"uuid": "2b07a361-5d1b-4bb9-a61e-a7708cf57ecb",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Capra ibex",
+"n": 5029
+},
+{
+"f": "goat-1.svg",
+"node": "Capra",
+"uuid": "52c28a94-15e2-482d-ac4d-f75ce7b09b95",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Gopal Murali",
+"specific": "Capra nubiana",
+"n": 4358
+},
+{
+"f": "goat-2.svg",
+"node": "Capra",
+"uuid": "8a78f168-49fc-446a-9be4-5fc54e78074e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kai Caspar",
+"specific": "Capra caucasica",
+"n": 23440
+},
+{
+"f": "goat-3.svg",
+"node": "Capra",
+"uuid": "178701ce-35a2-4c5f-be84-560d50d00b46",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "An Ignorant Atheist",
+"specific": "Capra aegagrus hircus",
+"n": 1488
+},
+{
+"f": "goat-4.svg",
+"node": "Capra",
+"uuid": "2c7d7efa-371e-4ff7-8754-11559792e199",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Katy Lawler",
+"specific": "Capra aegagrus hircus",
+"n": 5145
+}
+],
+"archaea": [
+{
+"f": "archaea-0.svg",
+"node": "Archaea",
+"uuid": "ac77eca2-e484-4ab4-9cef-9e7dd38ddbb8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Nanoarchaeum equitans",
+"n": 1380
+},
+{
+"f": "archaea-1.svg",
+"node": "Archaea",
+"uuid": "1c212abe-5959-4488-9afe-0a7b2532f96c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Methanobrevibacter smithii",
+"n": 1070
+},
+{
+"f": "archaea-2.svg",
+"node": "Archaea",
+"uuid": "53b38afc-18aa-447c-bac8-35b6ec26233c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Picrophilus torridus",
+"n": 3394
+},
+{
+"f": "archaea-3.svg",
+"node": "Archaea",
+"uuid": "6686e9c7-e93b-424a-b132-20e8b9d443cd",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Methanosphaera stadtmanae",
+"n": 2249
+},
+{
+"f": "archaea-4.svg",
+"node": "Archaea",
+"uuid": "6f81be81-4d21-4284-bcee-757c1ebd8865",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Methanosarcina barkeri",
+"n": 1660
+}
+],
+"oomyc": [
+{
+"f": "oomyc-0.svg",
+"node": "Oomycota",
+"uuid": "53b543aa-2a5e-4407-88cd-6acbb0b5c3f9",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Bremia lactucae",
+"n": 8136
+},
+{
+"f": "oomyc-1.svg",
+"node": "Oomycota",
+"uuid": "8f885440-c1bf-4d95-83e4-30d4ff24e993",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Sclerospora",
+"n": 4626
+},
+{
+"f": "oomyc-2.svg",
+"node": "Oomycota",
+"uuid": "f2e0f985-daba-4eb1-8727-eb667d2c3f96",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Phytophthora",
+"n": 13358
+}
+],
+"lung": [
+{
+"f": "lung-0.svg",
+"node": "Coelacanthiformes",
+"uuid": "f81f45c4-b7de-437c-8e51-48299d131ac3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Tasman Dixon",
+"specific": "Foreyia maxkuhni",
+"n": 44604
+},
+{
+"f": "lung-1.svg",
+"node": "Coelacanthiformes",
+"uuid": "12c38a8a-6d68-4af3-ada3-05cafdfc25c2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Chuanixn Yu",
+"specific": "Latimeria chalumnae",
+"n": 7830
+},
+{
+"f": "lung-2.svg",
+"node": "Coelacanthiformes",
+"uuid": "4b9a8105-c0a2-405f-a27e-42314dfd3f1f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "François-Louis PELISSIER",
+"specific": "Axelrodichthys",
+"n": 19359
+},
+{
+"f": "lung-3.svg",
+"node": "Coelacanthiformes",
+"uuid": "54d7cfdf-9ff5-48a3-b8b9-f3b315414c66",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Yan Wong",
+"specific": "Latimeria chalumnae",
+"n": 2873
+},
+{
+"f": "lung-4.svg",
+"node": "Coelacanthiformes",
+"uuid": "9785c4ca-e881-4e42-b359-212dd9c38aee",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Latimeria chalumnae",
+"n": 8273
+}
+]
+}
