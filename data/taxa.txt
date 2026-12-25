@@ -124,4 +124,4 @@
 哺乳|rabbit|兔|Lagomorpha@ORDER|Lagomorpha|Lagomorpha|
 哺乳|marsu|有袋类|Diprotodontia@ORDER|Marsupialia|Metatheria|
 哺乳|eleph|象|Proboscidea@ORDER|Elephants|Proboscidea|
-哺乳|mammal|全部哺乳|Mammalia@CLASS|Mammals|Mammalia|
+哺乳|mammal|全部哺乳|Mammalia@CLASS|Mammals|Mammalia|mouse,rat,rodent,bat,human,primate,dog,cat,carni,cattle,pig,sheep,whale,artio,horse,rabbit,marsu,eleph

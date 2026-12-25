@@ -1,0 +1,125 @@
+# 代号|图上的名字|拉丁名|剪影|一句话
+proteo|假单胞菌门|Pseudomonadota|proteo-4|霍乱弧菌、根瘤菌和住在你肚子里的许多菌都在这一门。你的线粒体，祖上也是这一门的。
+ecoli|大肠杆菌|Escherichia coli|ecoli-0|二十分钟一代，什么都肯吃。分子生物学差不多是用它一样东西建起来的。
+bacil|芽孢杆菌门|Bacillota|bacil-0|会把自己缩成一粒种子似的芽孢，煮不死、晒不死。酸奶、炭疽和肉毒都是它们。
+actino|放线菌门|Actinomycetota|asco-3|长得像霉的细菌。雨后泥土的气味是它们放的，医院里的抗生素，大半从它们那里来。
+bactero|拟杆菌门|Bacteroidota|proteo-1|肠子里数它们最多，专拆我们自己拆不动的菜叶。
+cyano|蓝细菌|Cyanobacteriota|cyano-3|二十多亿年前，把天空换成有氧气的，就是它们。
+bacteria|其余细菌|Bacteria|cyano-4|有名字的细菌两万多种，没有名字的，可能有几百万，也可能有一万亿。
+eury|甲烷菌等|Methanobacteriota|cyano-0|住在沼泽、牛胃和盐湖里，把氢气和二氧化碳变成沼气。
+archaea|其余古菌|Archaea|p:archaea-2|1977 年以前，没有人知道它们是另一家。我们自己，是从它们当中一支里长出来的。
+virus|病毒|Viruses|virus-2|没有细胞，也不会自己过日子。有名字的一万七千多种，海里每一滴水都有上百万个。
+diatom|硅藻|Bacillariophyta|diatom-0|住在玻璃盒子里的单细胞藻。地球上每五口氧气，大约有一口是它们放的。
+phaeo|褐藻|Phaeophyceae|phaeo-2|海带和巨藻。看着像草木，其实离草木很远，离硅藻很近。
+dino|甲藻|Dinoflagellata|dino-1|赤潮是它们，夜里海浪发光也是它们。珊瑚的颜色，来自住在里面的一种。
+cilio|纤毛虫|Ciliophora|cilio-2|草履虫这一家。一个细胞，却有嘴、有排水泵，还有两种细胞核。
+apico|疟原虫等|Apicomplexa|apico-3|全都寄生。它们身上还留着一小块不再光合的叶绿体，祖上是藻。
+foram|有孔虫|Foraminifera|foram-0|一个细胞，会给自己盖有许多房间的壳。金字塔的石头，就是它们的壳堆成的。
+radio|放射虫|Radiozoa|radio-1|玻璃做的星星和铃铛。海克尔画了四千多种。
+amoeb|变形虫与黏菌|Amoebozoa|amoeb-2|没有形状，走到哪里算哪里。黏菌还会走迷宫。
+euglen|锥虫与眼虫|Euglenozoa|euglen-2|有的会晒太阳，有的钻进人的血里，带来昏睡病。
+oomyc|卵菌|Oomycota|p:oomyc-0|样子像霉，其实是海带的远亲。1845 年爱尔兰的土豆，烂在它手里。
+rhodo|红藻|Rhodophyta|p:rhodo-1|紫菜和石花菜。养细菌的琼脂，是从它们里面熬出来的。
+yeast|酿酒酵母|Saccharomyces cerevisiae|yeast-1|人最早养熟的生物之一。一半左右的基因，在你身上找得到亲戚。
+asco|子囊菌|Ascomycota|p:asco-1|青霉、松露、羊肚菌、脚气，还有大半的地衣。真菌里最大的一家。
+basid|担子菌|Basidiomycota|basid-3|伞形的蘑菇只是它们的果子，身子是地下几里长的细丝。
+microsp|微孢子虫|Microsporidia|dino-0|缩到最小的真菌，连线粒体也快扔掉了，只能住在别人的细胞里。
+fungi|其余真菌|Fungi|asco-2|有名字的真菌十五万多种，估计还有两三百万种没有人见过。
+chloro|绿藻|Chlorophyta|chloro-1|池塘变绿是它们。其中有一支上了岸，后来成了所有的草木。
+moss|苔藓|Bryophyta|moss-1|没有根，也没有水管，所以长不高。干上几年，浇一口水又活了。
+liver|地钱|Marchantiophyta|p:liver-1|贴着地长的小叶子，伸出一把把小伞。最早上岸的草木，大约和它差不多。
+fern|蕨类|Polypodiopsida|fern-1|不开花，靠孢子。叶子没有舒开的时候，卷得像提琴头。
+lyco|石松|Lycopodiopsida|lyco-0|三亿年前它们的亲戚长到三十米高，倒下来成了煤。今天的只有巴掌高。
+conifer|松柏|Pinopsida|p:conifer-0|种数不到一千，却占着北半球整整一圈森林。最高的树和最老的树，都在这一家。
+aster|菊科|Asteraceae|aster-0|一朵向日葵不是一朵花，是上千朵小花挤在一起，冒充一朵大的。
+orchid|兰科|Orchidaceae|orchid-3|三万多种，种子细得像灰，一点存粮也不带，全靠真菌喂大。
+legume|豆科|Fabaceae|legume-1|根上住着会固氮的细菌，所以瘦地也能长。孟德尔的豌豆在这里。
+rubia|茜草科|Rubiaceae|p:rubia-1|咖啡在这一家。你可能没听过这个科，它是有花植物里第四大的。
+grass|禾本科|Poaceae|p:grass-0|稻、麦、玉米、竹子。人吃进去的热量，差不多一半直接来自这一家。
+mint|唇形科|Lamiaceae|p:mint-0|薄荷、罗勒、迷迭香、丹参。茎多半是方的，叶子揉一揉就香。
+spurge|大戟科|Euphorbiaceae|p:spurge-1|橡胶、木薯、蓖麻、一品红。折断了，多半流白浆。
+rose|蔷薇科|Rosaceae|rose-2|苹果、梨、桃、樱花、草莓、玫瑰。果盘差不多被它们一家包了。
+arab|拟南芥|Arabidopsis thaliana|arab-1|路边的小草，没有人吃，也不好看。它是植物里被研究得最多的一种。
+brass|十字花科|Brassicaceae|brass-4|白菜、萝卜、油菜。卷心菜、花椰菜和羽衣甘蓝，是同一种。
+solan|茄科|Solanaceae|solan-4|土豆、番茄、辣椒、烟草，还有曼陀罗。一半端上桌，一半有毒。
+palm|棕榈科|Arecaceae|palm-2|椰子、枣、油棕。最大的种子和最长的叶子，都是它们的。
+flower|其余有花植物|Magnoliopsida|p:flower-0|三亿多年的草木里，它们来得最晚，占的地方最多。
+porif|海绵|Porifera|porif-3|没有嘴，没有神经，也没有肌肉，可是真的是动物。打散了，细胞会自己找回来拼好。
+antho|珊瑚与海葵|Anthozoa|p:antho-0|小小的虫子，盖出了从太空看得见的墙。
+hydro|水螅与水母|Hydrozoa|hydro-3|切成两段就是两只。有一种水母老了会变回小时候，从头再来。
+scypho|钵水母|Scyphozoa|scypho-3|身子里九成五以上是水。没有脑子，在海里漂了五亿年。
+cteno|栉水母|Ctenophora|cteno-1|八排梳子一样的纤毛，划起水来像彩虹。它们也许是所有动物里最早分出去的一支。
+platy|扁形虫|Platyhelminthes|platy-0|涡虫切成几百片，片片能活。多数亲戚是寄生的，像血吸虫和绦虫。
+elegans|秀丽线虫|Caenorhabditis elegans|elegans-2|一毫米长，九百五十九个细胞，每一个的来历都写在册子上。
+nemat|线虫|Nematoda|nemat-2|有人说，把地球上别的东西都拿掉，只留线虫，山川城市的样子还认得出来。
+annel|蚯蚓与沙蚕|Annelida|annel-0|身子一节一节的。达尔文最后一本书，写的是它们怎样翻耕了英格兰。
+rotif|轮虫|Rotifera|rotif-3|小到要用显微镜，头上两只转个不停的轮子。有一家几千万年没有见过雄的。
+bryoz|苔藓虫|Bryozoa|asco-0|贴在石头和船底的一片小格子，每格住一只，手拉手过日子。
+tardi|水熊虫|Tardigrada|tardi-2|晒干，冻到零下两百度，送上太空，回来浇点水，又走了。
+gastro|螺与蜗牛|Gastropoda|gastro-3|海里、河里、山上都有的软体动物，只有这一家。种数仅次于昆虫的几个大目。
+bival|贝|Bivalvia|bival-0|没有头。蛤、蚝、扇贝、贻贝。有一只北极蛤活了五百零七年，为了数清岁数把它弄死了。
+cephal|章鱼与乌贼|Cephalopoda|p:octo-4|三颗心，蓝的血，一半以上的神经长在胳膊里。神经怎样放电，是在鱿鱼身上弄明白的。
+mollus|其余软体|Mollusca|bival-2|石鳖、角贝、无板类，海边石头上不大有人看的那些。
+coleo|甲虫|Coleoptera|coleo-3|每四种动物，差不多有一种是甲虫。霍尔丹说：造物主大概特别喜欢甲虫。
+lepid|蝴蝶与蛾|Lepidoptera|lepid-1|翅上的颜色是一片片小鳞。九成是蛾，只是我们夜里看不见。
+ants|蚂蚁|Formicidae|ants-2|种地、放牧、打仗、蓄奴，都比人早。全世界的蚂蚁，大约有两亿亿只。
+bees|蜜蜂等|Apoidea|bees-4|会跳舞说话的只有几种，多数的蜂独来独往，自己挖洞。
+hymen|其余蜂类|Hymenoptera|hymen-4|多半是寄生蜂，把卵下在别的虫子身上。几乎每种虫子，都有一种专门对付它的蜂。
+droso|果蝇|Drosophilidae|droso-4|一只瓶子养几百只，十天一代。基因住在染色体上，是在它的眼睛上看出来的。
+mosq|蚊子|Culicidae|mosq-2|三千多种里，吸人血的不过一两百种。每年死在它们手里的人，仍有几十万。
+dipt|蝇与虻|Diptera|dipt-1|只有一对翅膀，另一对缩成了平衡棒，所以飞得最灵。
+hemip|蝉与蝽|Hemiptera|hemip-4|嘴是一根吸管。蚜虫、蝉、臭虫、水黾，都用它吸。
+ortho|蝗虫与蟋蟀|Orthoptera|ortho-1|用腿和翅膀拉琴。平时各过各的，挤多了就变成蝗灾。
+odon|蜻蜓|Odonata|odon-0|四片翅膀各动各的。抓虫子的时候，不是追，是算好了去等。
+blatt|蟑螂与白蚁|Blattodea|blatt-0|白蚁不是蚂蚁，是学会了过集体日子的蟑螂。
+insect|其余昆虫|Insecta|p:insect-1|螳螂、竹节虫、蜉蝣、草蛉、跳蚤、虱子，都在这里。
+spider|蜘蛛|Araneae|spider-0|全是吃肉的，只有一种吃素。同样粗细，它的丝比钢还韧。
+acari|蜱与螨|Acari|acari-1|灰尘里、草叶上、你的睫毛根上都有。多数小得没有人数过。
+scorp|蝎子|Scorpiones|scorp-0|四亿多年没怎么改样子。紫外灯一照，浑身发绿光。
+arach|其余蛛形|Arachnida|p:arach-3|盲蛛、拟蝎、避日蛛。看着像蜘蛛，其实不是。
+decap|虾与蟹|Decapoda|p:decap-2|十条腿。螃蟹这个样子，在演化里至少出现过五回。
+copep|桡足类|Copepoda|copep-2|海里的米粒。它们可能是地球上数目最多的动物，鱼和鲸都靠它们。
+crust|其余甲壳|Crustacea|p:crust-0|磷虾、藤壶、潮虫、水蚤。南极磷虾一种，加起来和全人类差不多重。
+myria|蜈蚣与马陆|Myriapoda|myria-4|叫百足，没有一种刚好一百。2021 年在澳洲找到一种，有一千三百零六条腿。
+echin|海胆与海参|Echinodermata|echin-3|身子分五份，没有头，用水压走路。可是论亲戚，它们离我们比离虫子近。
+tunic|海鞘|Ascidiacea|tunic-4|小时候像蝌蚪，有脊索；长大了找块石头坐下，把自己的脑子吃掉。
+shark|鲨与鳐|Elasmobranchii|shark-1|骨头是软的，牙一辈子换几万颗。有一种格陵兰鲨，能活两三百年以上。
+zebra|斑马鱼|Danio rerio|zebra-0|胚胎透明，三天就能看见心跳。养鱼的爱好者手里的小鱼，成了实验室的明星。
+cypri|鲤形目|Cypriniformes|cypri-1|鲤、鲫、草鱼、泥鳅。天下的淡水鱼，差不多四种里有一种是它们。
+catf|鲇形目|Siluriformes|catf-2|没有鳞，长着胡子，满身都是味蕾，用整个身子尝水。
+salmo|鲑鳟|Salmoniformes|salmo-0|在河里生，去海里长，再凭气味找回出生的那条小溪。
+bony|其余硬骨鱼|Teleostei|bony-3|带脊椎的动物里，有一半是它们。海马、金枪鱼、比目鱼、灯笼鱼，什么样子都有。
+xeno|爪蟾|Xenopus|xeno-0|打一针孕妇的尿就会产卵，从前拿它验孕。实验室里因此到处都有，后来第一只克隆蛙也是它。
+frog|蛙|Anura|frog-0|皮肤也用来呼吸，所以水一脏，它们最先知道。
+salam|蝾螈|Caudata|salam-2|断了的腿能长回来，骨头、肌肉、神经一样不缺。
+caec|蚓螈|Gymnophiona|caec-1|没有腿的两栖动物，一辈子在土里，连研究两栖的人也没见过几只。
+lizard|蜥蜴|Lacertilia|lizard-2|断尾求生。至少有几十回，各自把腿丢掉，变成蛇的样子。
+snake|蛇|Serpentes|snake-1|没有腿，没有眼皮，没有耳孔，却上得了树，下得了海。
+turtle|龟|Testudines|turtle-3|把肋骨长成了房子，肩胛骨住在肋骨里面，别的动物都是反过来的。
+croc|鳄|Crocodylia|croc-0|今天活着的动物里，和它最近的亲戚不是蜥蜴，是鸟。
+passer|雀形目|Passeriformes|passer-2|树上叫的多半是它们，占了鸟的六成。
+chick|鸡|Gallus gallus|chick-0|任何时候都有两百多亿只活着，比别的鸟加起来还重。三四千年前，它还只是林子里的野鸡。
+galli|其余鸡形目|Galliformes|galli-4|鹌鹑、雉、孔雀、火鸡。飞不远，跑得快。
+anser|鸭与雁|Anseriformes|anser-4|雁每年翻过喜马拉雅山。流感病毒平时就住在它们身上。
+parrot|鹦鹉|Psittaciformes|parrot-1|会给自己的孩子起名字。论脑子占身子的大小，和猿差不多。
+shore|鸻鹬与鸥|Charadriiformes|shore-2|有一只斑尾塍鹬，不吃不喝飞了一万三千多公里，十一天。
+bird|其余鸟|Aves|bird-2|鹰、鸮、企鹅、鹤、鸽子、蜂鸟。都是没有死掉的恐龙。
+mouse|小鼠|Mus musculus|mouse-0|论文里的主角，除了人，就数它。没有谁问过它愿不愿意。
+rat|大鼠|Rattus norvegicus|rat-0|第一种专门为实验养出来的哺乳动物。胳肢它，它会笑，只是声音太高，人听不见。
+rodent|其余啮齿目|Rodentia|rodent-1|松鼠、河狸、豚鼠、裸鼹鼠。每五种哺乳动物，有两种在这一目。
+bat|蝙蝠|Chiroptera|bat-1|唯一真会飞的兽。一只比拇指还小的，能活四十年。
+human|人|Homo sapiens|human-2|一种。八十多亿只。
+primate|其余灵长目|Primates|primate-0|五百多种，六成快要没有了。
+dog|狗|Canis familiaris|dog-3|灰狼的一个亚种，一万多年前跟人走了。种数这把尺上没有它。
+cat|猫|Felis catus|cat-1|不是人驯化了它，多半是它自己搬进来的。
+carni|其余食肉目|Carnivora|carni-1|虎、熊、海豹、鼬、大熊猫。大熊猫也在这里，虽然只吃竹子。
+cattle|牛|Bos taurus|cattle-0|世上的牛加起来，比所有野兽加起来重好几倍。
+pig|猪|Sus scrofa|pig-3|心脏的大小和人差不多。2022 年，第一颗改过基因的猪心，在人身上跳了两个月。
+sheep|绵羊|Ovis aries|sheep-1|多莉是一只绵羊。
+whale|鲸|Cetacea|whale-3|祖先是在水边走的偶蹄兽。蓝鲸的舌头，就有一头象那么重。
+artio|其余偶蹄目|Artiodactyla|artio-3|鹿、羚羊、骆驼、长颈鹿、河马、山羊。
+horse|马等奇蹄目|Perissodactyla|horse-2|马、貘、犀牛，如今只剩十几种。五千万年前，它们是地上最多的大兽。
+rabbit|兔|Lagomorpha|rabbit-1|不是啮齿动物，它有四颗上门牙，两颗藏在后面。
+marsu|袋鼠与考拉|Diprotodontia|marsu-3|孩子生下来只有豆子大，自己爬进口袋里接着长。论文数算的是所有的有袋类。
+eleph|象|Proboscidea|eleph-1|只剩三种。鼻子里没有骨头，有将近十万束肌肉。
+mammal|其余哺乳|Mammalia|bat-3|鼩鼱、刺猬、犰狳、树懒、海牛、鸭嘴兽。

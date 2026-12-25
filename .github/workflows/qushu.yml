@@ -1,0 +1,17 @@
+name: 取数
+on:
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: qushu, cancel-in-progress: true }
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy: { fail-fast: false, matrix: { s: [taxa, taxa2, genes, loc, pbdb, clades, phylopic, pic] } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=tools/qushu python3 tools/qushu/${{ matrix.s }}.py
+      - name: 存到 raw-${{ matrix.s }} 分支
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan raw-${{ matrix.s }}; git rm -rfq --cached .; git add -f out; git commit -qm raw; git push -f origin raw-${{ matrix.s }}
