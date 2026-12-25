@@ -1,0 +1,470 @@
+{
+"col": {
+"Trombidiformes": [
+[
+"order",
+10144,
+27
+]
+],
+"Sarcoptiformes": [
+[
+"order",
+12518,
+0
+]
+],
+"Mesostigmata": [
+[
+"order",
+5434,
+0
+]
+],
+"Ixodida": [
+[
+"order",
+867,
+0
+]
+],
+"Holothyrida": [
+[
+"order",
+31,
+0
+]
+],
+"Opilioacarida": [
+[
+"order",
+53,
+3
+]
+],
+"Parasitiformes": [
+[
+"superorder",
+6385,
+3
+]
+],
+"Acariformes": [
+[
+"superorder",
+22662,
+27
+]
+],
+"Microsporidia": [
+[
+"subphylum",
+1222,
+0
+]
+],
+"Microsporea": [
+[
+"class",
+1182,
+0
+]
+],
+"Bacillariophyceae": [
+[
+"class",
+1101,
+2
+]
+],
+"Ochrophyta": [
+[
+"phylum",
+1101,
+2
+]
+],
+"Rhodophyta": [
+[
+"phylum",
+0,
+0
+]
+],
+"Florideophyceae": [
+[
+"class",
+0,
+0
+]
+],
+"Chlorophyta": [
+[
+"phylum",
+0,
+0
+]
+],
+"Chlorophyceae": [
+[
+"class",
+0,
+0
+]
+],
+"Ulvophyceae": [
+[
+"class",
+0,
+0
+]
+],
+"Trebouxiophyceae": [
+[
+"class",
+0,
+0
+]
+],
+"Euglenozoa": [
+[
+"phylum",
+0,
+0
+]
+],
+"Euglenophyceae": [
+[
+"class",
+0,
+0
+]
+],
+"Kinetoplastea": [
+[
+"class",
+0,
+0
+]
+],
+"Dinophyceae": [
+[
+"class",
+259,
+31
+]
+],
+"Oomycota": [
+[
+"phylum",
+1673,
+0
+]
+],
+"Peronosporea": [
+[
+"class",
+1641,
+0
+]
+],
+"Sauria": [
+[
+"genus",
+1,
+0
+]
+],
+"Mus": [
+[
+"genus",
+39,
+0
+],
+[
+"subgenus",
+12,
+0
+]
+],
+"Eukaryota": [
+[
+"domain",
+2233456,
+173034
+]
+],
+"Animalia": [
+[
+"kingdom",
+1622524,
+131203
+]
+],
+"Plantae": [
+[
+"kingdom",
+390881,
+1661
+]
+],
+"Chromista": [
+[
+"kingdom",
+61525,
+40017
+]
+],
+"Protozoa": [
+[
+"kingdom",
+1435,
+0
+]
+]
+},
+"mesh": {
+"bacil": {
+"p": 424686,
+"tr": "\"bacillota\"[MeSH Terms]",
+"py": [
+4738,
+5752,
+8456,
+12156,
+16291,
+15537,
+15218,
+17269,
+20686,
+24942,
+32736,
+43962,
+57409,
+62827,
+62267,
+29916
+]
+},
+"conifer": {
+"p": 17779,
+"tr": "\"pinaceae\"[MeSH Terms] OR \"cupressaceae\"[MeSH Terms] OR \"taxaceae\"[MeSH Terms] OR \"araucariaceae\"[MeSH Terms]",
+"py": [
+68,
+47,
+44,
+3,
+3,
+6,
+2,
+8,
+26,
+72,
+1670,
+3313,
+3903,
+3877,
+3590,
+1564
+]
+},
+"blatt": {
+"p": 8514,
+"tr": "\"cockroaches\"[MeSH Terms] OR \"isoptera\"[MeSH Terms]",
+"py": [
+72,
+77,
+101,
+23,
+408,
+450,
+328,
+388,
+513,
+507,
+859,
+1088,
+1165,
+1141,
+1050,
+394
+]
+},
+"myria": {
+"p": 77,
+"tr": "\"chilopoda\"[MeSH Terms]",
+"py": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+71,
+7
+]
+},
+"salam": {
+"p": 12103,
+"tr": "\"caudata\"[MeSH Terms]",
+"py": [
+177,
+216,
+431,
+727,
+1004,
+997,
+1030,
+1047,
+961,
+907,
+852,
+835,
+941,
+901,
+744,
+284
+]
+},
+"caec": {
+"p": 157,
+"tr": "\"caecilian*\"[Title]",
+"py": [
+0,
+0,
+0,
+1,
+2,
+7,
+6,
+4,
+3,
+8,
+20,
+24,
+30,
+19,
+28,
+8
+]
+},
+"squam": {
+"p": 30868,
+"tr": "\"lizards\"[MeSH Terms] OR \"snakes\"[MeSH Terms]",
+"py": [
+218,
+272,
+495,
+1215,
+2377,
+1171,
+985,
+998,
+1236,
+1644,
+2479,
+3098,
+4018,
+4576,
+4685,
+1734
+]
+},
+"foram": {
+"p": 666,
+"tr": "\"foraminifera\"[MeSH Terms]",
+"py": [
+4,
+0,
+3,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+23,
+136,
+202,
+208,
+101
+]
+},
+"radio": {
+"p": 80,
+"tr": "\"radiolaria*\"[Title]",
+"py": [
+3,
+1,
+3,
+2,
+0,
+3,
+1,
+1,
+0,
+2,
+4,
+6,
+12,
+13,
+16,
+11
+]
+},
+"crust": {
+"p": 57284,
+"tr": "\"crustacea\"[MeSH Terms]",
+"py": [
+364,
+278,
+541,
+1423,
+2147,
+2257,
+1705,
+1600,
+1823,
+2003,
+4442,
+6350,
+8747,
+10476,
+9951,
+4300
+]
+},
+"cteno": {
+"p": 333,
+"tr": "\"ctenophora\"[MeSH Terms]",
+"py": [
+4,
+0,
+2,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+8,
+27,
+61,
+100,
+112,
+22
+]
+}
+}
+}
