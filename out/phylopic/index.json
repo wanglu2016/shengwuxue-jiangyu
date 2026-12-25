@@ -1,0 +1,5258 @@
+{
+"proteo": [
+{
+"f": "proteo-0.svg",
+"node": "Pseudomonadota",
+"uuid": "cfc20a7f-07ec-43aa-a847-45152c01d271",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Pelagibacter ubique",
+"n": 1328
+},
+{
+"f": "proteo-1.svg",
+"node": "Pseudomonadota",
+"uuid": "13714039-33ef-41e1-99f1-7d4671513b0b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Nitrosomonas europaea",
+"n": 1210
+},
+{
+"f": "proteo-2.svg",
+"node": "Pseudomonadota",
+"uuid": "7e0c7658-4df1-4621-8521-1c8f53f57d6c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Aurantimonas",
+"n": 1087
+},
+{
+"f": "proteo-3.svg",
+"node": "Pseudomonadota",
+"uuid": "2db7b2d5-ea46-4d51-a995-d0d637e8f668",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Thiothrix nivea",
+"n": 2167
+},
+{
+"f": "proteo-4.svg",
+"node": "Pseudomonadota",
+"uuid": "35961802-93a1-4ab8-b57b-8c4e678388d1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Chromatium okenii",
+"n": 1397
+}
+],
+"ecoli": [
+{
+"f": "ecoli-0.svg",
+"node": "Escherichia coli",
+"uuid": "27d35deb-98bb-4833-8121-8750f35cd09b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Escherichia coli",
+"n": 18103
+}
+],
+"bacil": [
+{
+"f": "bacil-0.svg",
+"node": "Bacillus",
+"uuid": "47e927cb-ad31-440c-8127-09a584613928",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Bacillus subtilis",
+"n": 1039
+},
+{
+"f": "bacil-1.svg",
+"node": "Bacillus",
+"uuid": "2307fe6c-8ee6-4382-8b0d-cea7ec80df3f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Bacillus subtilis",
+"n": 23641
+}
+],
+"cyano": [
+{
+"f": "cyano-0.svg",
+"node": "Cyanobacteria",
+"uuid": "9a7caf63-cd50-4841-a2bc-33ed6ec44856",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Arthrospira platensis",
+"n": 1117
+},
+{
+"f": "cyano-1.svg",
+"node": "Cyanobacteria",
+"uuid": "258c3e3c-42d3-49a6-9cbd-6c410dcf8aa0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ben Liebeskind",
+"specific": "Cyanobacteriota",
+"n": 16928
+},
+{
+"f": "cyano-2.svg",
+"node": "Cyanobacteria",
+"uuid": "d534db8b-54bf-4ee2-994a-14df574a0b9f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Vampirovibrionophyceae",
+"n": 14347
+},
+{
+"f": "cyano-3.svg",
+"node": "Cyanobacteria",
+"uuid": "707e4fdb-d983-4229-8f5f-f74ade9fd5ac",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Spirulina labyrinthiformis",
+"n": 3970
+},
+{
+"f": "cyano-4.svg",
+"node": "Cyanobacteria",
+"uuid": "ed288a37-2d3c-412a-a0d7-ebe777402573",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Trichormus variabilis",
+"n": 1187
+}
+],
+"virus": [
+{
+"f": "virus-0.svg",
+"node": "Viruses",
+"uuid": "3813d3bb-8bad-469c-99b6-fcea358b1d49",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Alphainfluenzavirus influenzae",
+"n": 9099
+},
+{
+"f": "virus-1.svg",
+"node": "Viruses",
+"uuid": "3a7225cc-67d3-40e6-a1d1-57430c97193b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Alphainfluenzavirus influenzae",
+"n": 59761
+},
+{
+"f": "virus-2.svg",
+"node": "Viruses",
+"uuid": "294bb97c-908c-42e8-b91c-ad116fb74dca",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Podoviridae",
+"n": 3843
+},
+{
+"f": "virus-3.svg",
+"node": "Viruses",
+"uuid": "81bc7804-4940-4fa5-a1ca-dd6c3a26aaa2",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "CDC (Alissa Eckert; Dan Higgins)",
+"specific": "SARS-CoV-2",
+"n": 10609
+},
+{
+"f": "virus-4.svg",
+"node": "Viruses",
+"uuid": "ff9315b1-bc2b-47f0-b02f-5b0cc22fdc35",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "SARS-CoV-2",
+"n": 59227
+}
+],
+"diatom": [
+{
+"f": "diatom-0.svg",
+"node": "Bacillariophyceae",
+"uuid": "1ac6db29-fe9e-49d2-87de-4dbbd1767af5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Coscinodiscophyceae",
+"n": 64373
+},
+{
+"f": "diatom-1.svg",
+"node": "Bacillariophyceae",
+"uuid": "e27ca2ef-8067-459d-9ead-67bd1dc75438",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Sarah Frail",
+"specific": "Triceratium morlandii",
+"n": 27139
+},
+{
+"f": "diatom-2.svg",
+"node": "Bacillariophyceae",
+"uuid": "5065f66b-c747-41c3-b8e8-20b85c07256a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Thalassiosirales",
+"n": 5236
+},
+{
+"f": "diatom-3.svg",
+"node": "Bacillariophyceae",
+"uuid": "0f60f84e-383a-4b3c-9fb7-514bc53cb209",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Sarah Frail",
+"specific": "Terpsinoë musica",
+"n": 4504
+}
+],
+"phaeo": [
+{
+"f": "phaeo-0.svg",
+"node": "Phaeophyceae",
+"uuid": "0a61962f-7d02-435c-aca0-d2fd0b757fc3",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Choristocarpus tenellus",
+"n": 3065
+},
+{
+"f": "phaeo-1.svg",
+"node": "Phaeophyceae",
+"uuid": "09dddfa1-d566-40e7-8a4e-ac9d2c154d27",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kurtis Wothe",
+"specific": "Fucophycidae",
+"n": 4692
+},
+{
+"f": "phaeo-2.svg",
+"node": "Phaeophyceae",
+"uuid": "61e2982f-07d4-44db-ac00-27a2d86ca855",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Yan Wong",
+"specific": "Fucus serratus",
+"n": 27290
+},
+{
+"f": "phaeo-3.svg",
+"node": "Phaeophyceae",
+"uuid": "adcfabc6-2e79-43cb-af0f-86fad9c17182",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Felix Vaux",
+"specific": "Durvillaea antarctica",
+"n": 11265
+},
+{
+"f": "phaeo-4.svg",
+"node": "Phaeophyceae",
+"uuid": "da150717-f583-4c09-91e1-ffeba0744242",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mario Quevedo",
+"specific": "Saccorhiza polyschides",
+"n": 10724
+}
+],
+"dino": [
+{
+"f": "dino-0.svg",
+"node": "Dinoflagellata",
+"uuid": "6f3b3c58-0049-4fd4-b4d5-74b6d455a5ac",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Polykrikos schwartzii",
+"n": 4297
+},
+{
+"f": "dino-1.svg",
+"node": "Dinoflagellata",
+"uuid": "86d1255f-cfad-40c0-bf4d-04e7e6acb1c5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Symbiodinium sp.",
+"n": 5258
+},
+{
+"f": "dino-2.svg",
+"node": "Dinoflagellata",
+"uuid": "8c649d40-eb08-42f1-a95e-56497d07e69f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Peridinium cinctum",
+"n": 3052
+},
+{
+"f": "dino-3.svg",
+"node": "Dinoflagellata",
+"uuid": "9a1bf97c-ffb0-464a-83be-eaeff23c1fc0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Noctiluca scintillans",
+"n": 1550
+},
+{
+"f": "dino-4.svg",
+"node": "Dinoflagellata",
+"uuid": "573efc92-2521-453c-9fa3-0b356d78b910",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Ceratium hirundinella",
+"n": 3256
+}
+],
+"cilio": [
+{
+"f": "cilio-0.svg",
+"node": "Ciliophora",
+"uuid": "4bc4ab1b-852e-413a-87b5-6c63fb059d40",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Paramecium tetraurelia",
+"n": 1227
+},
+{
+"f": "cilio-1.svg",
+"node": "Ciliophora",
+"uuid": "595359bd-6638-4900-8536-82b2ed511a25",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Paramecium tetraurelia",
+"n": 23898
+},
+{
+"f": "cilio-2.svg",
+"node": "Ciliophora",
+"uuid": "77801963-4647-4921-9c6a-44ab9beb3917",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Emily Jane McTavish, from http://chestofbooks.com/animals/Manual-Of-Zoology/images/I-Order-Ciliata-41.jpg",
+"specific": "Ciliophora",
+"n": 47236
+},
+{
+"f": "cilio-3.svg",
+"node": "Ciliophora",
+"uuid": "1e5f0a82-2e81-42c3-8650-6021a11dde0e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Odontostomatea",
+"n": 41587
+},
+{
+"f": "cilio-4.svg",
+"node": "Ciliophora",
+"uuid": "456d3821-2308-4842-9bb3-d82620cdf101",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Chattonidium setense",
+"n": 11476
+}
+],
+"apico": [
+{
+"f": "apico-0.svg",
+"node": "Apicomplexa",
+"uuid": "1fbf2158-aab2-40be-9561-94ed6f7d1758",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Livio Ruzzante",
+"specific": "Plasmodium falciparum",
+"n": 2644
+},
+{
+"f": "apico-1.svg",
+"node": "Apicomplexa",
+"uuid": "b21680aa-d2e0-4615-989a-76544f43c2e2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Plasmodium vivax",
+"n": 1423
+},
+{
+"f": "apico-2.svg",
+"node": "Apicomplexa",
+"uuid": "c722e81c-d41b-43bb-958d-f64d50e39074",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Eimeria necatrix",
+"n": 958
+},
+{
+"f": "apico-3.svg",
+"node": "Apicomplexa",
+"uuid": "07ce0b22-a792-4e66-bb31-369255e5dd56",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Apicomplexa",
+"n": 9983
+},
+{
+"f": "apico-4.svg",
+"node": "Apicomplexa",
+"uuid": "6236ff9f-c7d2-491d-8e05-a39829b1ce10",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Sarah Frail",
+"specific": "Plasmodium falciparum",
+"n": 7292
+}
+],
+"foram": [
+{
+"f": "foram-0.svg",
+"node": "Foraminifera",
+"uuid": "1776342b-d628-48f2-a292-3e8479ff95b4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Astrammina rara",
+"n": 17589
+},
+{
+"f": "foram-1.svg",
+"node": "Foraminifera",
+"uuid": "6106721c-f9d7-42b2-ba0d-621ed889840d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jonathan Pople",
+"specific": "Platysolenites antiquissimus",
+"n": 6193
+},
+{
+"f": "foram-2.svg",
+"node": "Foraminifera",
+"uuid": "e6d6b259-fcf1-4cd7-8d58-78709f02d94b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Halyphysema tumanowiczii",
+"n": 16710
+},
+{
+"f": "foram-3.svg",
+"node": "Foraminifera",
+"uuid": "1c6b78d5-dde5-4966-b73f-b515ea00aa98",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Astrorhiza limicola",
+"n": 31673
+},
+{
+"f": "foram-4.svg",
+"node": "Foraminifera",
+"uuid": "263222b4-4993-4e26-822d-1ed56802fc51",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Pelosina variabilis",
+"n": 4959
+}
+],
+"radio": [
+{
+"f": "radio-0.svg",
+"node": "Radiolaria",
+"uuid": "8b8d9ef8-d39f-4877-aa3e-619abdf614cd",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Wolfgang Kiessling",
+"specific": "Spumellaria",
+"n": 3238
+},
+{
+"f": "radio-1.svg",
+"node": "Radiolaria",
+"uuid": "bec8f397-50ff-4e71-81ae-55149d401247",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Miguel M. Sandin",
+"specific": "Stigmostylus ferrusi",
+"n": 64125
+},
+{
+"f": "radio-2.svg",
+"node": "Radiolaria",
+"uuid": "196a4349-21a7-4db0-b5d5-50c55d1fad18",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Miguel M. Sandin",
+"specific": "Heliosphaera bifurcus",
+"n": 78118
+},
+{
+"f": "radio-3.svg",
+"node": "Radiolaria",
+"uuid": "4150d237-b940-4ce3-a370-7d09c67341d8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Dinah Challen",
+"specific": "Lampterium",
+"n": 7112
+},
+{
+"f": "radio-4.svg",
+"node": "Radiolaria",
+"uuid": "c8cb3cc9-04bd-4c3d-b3b5-34cdc3a42c2e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Hexacontium",
+"n": 13013
+}
+],
+"amoeb": [
+{
+"f": "amoeb-0.svg",
+"node": "Amoebozoa",
+"uuid": "f1ed2bb2-021d-4cdf-a4f2-c6c4bdda96f7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Thecamoeba",
+"n": 2692
+},
+{
+"f": "amoeb-1.svg",
+"node": "Amoebozoa",
+"uuid": "2381c3db-77e3-4540-8d7e-1ddac00e576f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Entamoeba histolytica",
+"n": 6252
+},
+{
+"f": "amoeb-2.svg",
+"node": "Amoebozoa",
+"uuid": "4227f7b5-b1e5-4af6-99cc-af68795f5855",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Amoeba proteus",
+"n": 3426
+},
+{
+"f": "amoeb-3.svg",
+"node": "Amoebozoa",
+"uuid": "7c28ac46-45a4-4ba9-8a37-ad9959bf9491",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Amoeba proteus",
+"n": 4119
+},
+{
+"f": "amoeb-4.svg",
+"node": "Amoebozoa",
+"uuid": "a039e19e-a533-4ed9-92ad-ddba6da7801f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Amoebidae",
+"n": 2744
+}
+],
+"euglen": [
+{
+"f": "euglen-0.svg",
+"node": "Euglenozoa",
+"uuid": "6fe75b0b-1488-4193-8523-f240c2d59575",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Parabodo caudatus",
+"n": 2555
+},
+{
+"f": "euglen-1.svg",
+"node": "Euglenozoa",
+"uuid": "a862dac7-1e49-4f51-b67b-4c974ec29ab2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Bodo",
+"n": 2613
+},
+{
+"f": "euglen-2.svg",
+"node": "Euglenozoa",
+"uuid": "d556ee0c-fab4-4e91-8ce7-5aef613a25be",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Bodo saltans",
+"n": 7719
+},
+{
+"f": "euglen-3.svg",
+"node": "Euglenozoa",
+"uuid": "e0d5529a-2984-4ed1-b22b-a284d66f442d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Matus Valach",
+"specific": "Diplonema papillatum",
+"n": 2763
+},
+{
+"f": "euglen-4.svg",
+"node": "Euglenozoa",
+"uuid": "9c80947d-eb46-4a7e-b29a-208a6f0c0f93",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Euglena",
+"n": 1649
+}
+],
+"rhodo": [
+{
+"f": "rhodo-0.svg",
+"node": "Rhodophyta",
+"uuid": "a309ba95-f8cf-4a2f-a7bd-e62df84b3caa",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Nina Pohl",
+"specific": "Picomonas judraskeda",
+"n": 2574
+},
+{
+"f": "rhodo-1.svg",
+"node": "Rhodophyta",
+"uuid": "e1cf9a4f-3280-4310-9c84-c681330fe2a5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Rhodelphis limneticus",
+"n": 2356
+},
+{
+"f": "rhodo-2.svg",
+"node": "Rhodophyta",
+"uuid": "06f51be7-5b0d-47b2-b1a7-f962344fb23b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Nina Pohl",
+"specific": "Picomonas judraskeda",
+"n": 5136
+},
+{
+"f": "rhodo-3.svg",
+"node": "Rhodophyta",
+"uuid": "5ece50ef-fe0a-4691-b88f-b499062a4bdd",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Galdieria sulphuraria",
+"n": 2837
+},
+{
+"f": "rhodo-4.svg",
+"node": "Rhodophyta",
+"uuid": "edd285b1-f73d-4198-b5ed-fb521452a595",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Picomonadea",
+"n": 8273
+}
+],
+"yeast": [
+{
+"f": "yeast-0.svg",
+"node": "Saccharomyces",
+"uuid": "347bc4ab-c1e0-4313-9ea1-939c2ad71232",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Wayne Decatur",
+"specific": "Saccharomyces cerevisiae",
+"n": 1262
+},
+{
+"f": "yeast-1.svg",
+"node": "Saccharomyces",
+"uuid": "35db2572-a27d-4f83-9b45-11195d6fd5af",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jon M Laurent",
+"specific": "Saccharomyces cerevisiae",
+"n": 1538
+},
+{
+"f": "yeast-2.svg",
+"node": "Saccharomyces",
+"uuid": "bfe69629-5eaf-4260-a021-176ed3f23eeb",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Saccharomyces cerevisiae",
+"n": 15836
+},
+{
+"f": "yeast-3.svg",
+"node": "Saccharomyces",
+"uuid": "e602729e-044f-4d2b-bab2-64a87a0b48c7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Saccharomyces cereviseae",
+"n": 8650
+}
+],
+"asco": [
+{
+"f": "asco-0.svg",
+"node": "Ascomycota",
+"uuid": "347bc4ab-c1e0-4313-9ea1-939c2ad71232",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Wayne Decatur",
+"specific": "Saccharomyces cerevisiae",
+"n": 1262
+},
+{
+"f": "asco-1.svg",
+"node": "Ascomycota",
+"uuid": "35db2572-a27d-4f83-9b45-11195d6fd5af",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jon M Laurent",
+"specific": "Saccharomyces cerevisiae",
+"n": 1538
+},
+{
+"f": "asco-2.svg",
+"node": "Ascomycota",
+"uuid": "595b8e2f-22c6-4f34-a737-507ae17e0529",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Yarrowia lipolytica",
+"n": 3810
+},
+{
+"f": "asco-3.svg",
+"node": "Ascomycota",
+"uuid": "9c687278-9175-4c56-a3de-997b23ff6fd8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Schizosaccharomyces pombe",
+"n": 1740
+},
+{
+"f": "asco-4.svg",
+"node": "Ascomycota",
+"uuid": "a21310f5-2762-495d-b996-bc0bef7203fd",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ben Liebeskind",
+"specific": "Schizosaccharomyces pombe",
+"n": 1654
+}
+],
+"basid": [
+{
+"f": "basid-0.svg",
+"node": "Agaricomycetes",
+"uuid": "0314aaed-ad90-4b98-a340-86efc69fef15",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lauren Otolski",
+"specific": "Boletus",
+"n": 2549
+},
+{
+"f": "basid-1.svg",
+"node": "Agaricomycetes",
+"uuid": "0ec7e6e6-e115-450a-b346-c40685ed3b1a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Riccardo Percudani",
+"specific": "Laccaria",
+"n": 5621
+},
+{
+"f": "basid-2.svg",
+"node": "Agaricomycetes",
+"uuid": "bcea4987-e016-47df-a26d-fe51f100ae32",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Nikolas J. Kaplanis",
+"specific": "Boletus edulis",
+"n": 47734
+},
+{
+"f": "basid-3.svg",
+"node": "Agaricomycetes",
+"uuid": "e5d32221-7ea9-46ed-8e0a-d9dbddab0b4a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Boletus edulis",
+"n": 3927
+}
+],
+"chloro": [
+{
+"f": "chloro-0.svg",
+"node": "Chlorophyta",
+"uuid": "54c9a25f-17c0-4a90-a8c6-78fb90bf6fb4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Nephroselmis rotunda",
+"n": 1825
+},
+{
+"f": "chloro-1.svg",
+"node": "Chlorophyta",
+"uuid": "56538f18-f0db-4323-b969-594357da11fe",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Chlamydomonas reinhardtii",
+"n": 5009
+},
+{
+"f": "chloro-2.svg",
+"node": "Chlorophyta",
+"uuid": "dc8d1b6e-1aca-40dc-af8f-31952b976583",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Mesostigma viride",
+"n": 2259
+},
+{
+"f": "chloro-3.svg",
+"node": "Chlorophyta",
+"uuid": "e6002541-1d00-4490-a7e4-3842e8e70cdd",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Palmophyllophyceae",
+"n": 6920
+},
+{
+"f": "chloro-4.svg",
+"node": "Chlorophyta",
+"uuid": "2a848d05-39b9-444d-95ce-4dbb137e7165",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Coleochaete orbicularis",
+"n": 4100
+}
+],
+"moss": [
+{
+"f": "moss-0.svg",
+"node": "Bryophyta",
+"uuid": "2b8aac96-adca-45f6-9b9d-03934136d993",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Takakia lepidozioides",
+"n": 8496
+},
+{
+"f": "moss-1.svg",
+"node": "Bryophyta",
+"uuid": "4557977d-1b23-4a68-8e82-4de1b030e04b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Takakia lepidozioides",
+"n": 10182
+},
+{
+"f": "moss-2.svg",
+"node": "Bryophyta",
+"uuid": "03f35d16-fc56-4151-b8ff-8402c69177e4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Cololejeunea aequabilis",
+"n": 10366
+},
+{
+"f": "moss-3.svg",
+"node": "Bryophyta",
+"uuid": "3a4c1f0e-eeb5-4bd3-b2e7-d282001b3d5d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Hepaticopsida",
+"n": 4284
+},
+{
+"f": "moss-4.svg",
+"node": "Bryophyta",
+"uuid": "4054a966-b5e1-425d-924e-352593ff9a1d",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Ernst Haeckel (vectorized by T. Michael Keesey)",
+"specific": "Scapania subalpina",
+"n": 11841
+}
+],
+"fern": [
+{
+"f": "fern-0.svg",
+"node": "Polypodiopsida",
+"uuid": "2d2bd6f4-be5e-48de-a61a-510f09692e48",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Polystichum lonchitis",
+"n": 38860
+},
+{
+"f": "fern-1.svg",
+"node": "Polypodiopsida",
+"uuid": "a8ddb1f7-64f2-4c27-b52c-7c47751ca292",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Blechum",
+"n": 7533
+},
+{
+"f": "fern-2.svg",
+"node": "Polypodiopsida",
+"uuid": "aea1dbe9-4d59-4d3f-992e-994fc4c10365",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Polypodium glycyrrhiza",
+"n": 28333
+},
+{
+"f": "fern-3.svg",
+"node": "Polypodiopsida",
+"uuid": "ee243ea1-c311-4fa2-b730-928b80117515",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Polypodium vulgare",
+"n": 42426
+}
+],
+"lyco": [
+{
+"f": "lyco-0.svg",
+"node": "Lycopodiopsida",
+"uuid": "2c5cc5b4-bdfe-4c3b-895d-27176e46c9ec",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Lycopodium clavatum",
+"n": 49761
+},
+{
+"f": "lyco-1.svg",
+"node": "Lycopodiopsida",
+"uuid": "13963300-dd8c-4717-8be0-13476507e8e6",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Isoetes lacustris",
+"n": 23602
+},
+{
+"f": "lyco-2.svg",
+"node": "Lycopodiopsida",
+"uuid": "3ba1c08e-2b91-4b1d-9264-81cc0e0355e1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Lycopodium clavatum",
+"n": 79569
+},
+{
+"f": "lyco-3.svg",
+"node": "Lycopodiopsida",
+"uuid": "a84e7362-a1da-4782-bf8e-640096e70269",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Selaginella kraussiana",
+"n": 52170
+},
+{
+"f": "lyco-4.svg",
+"node": "Lycopodiopsida",
+"uuid": "c668e659-5633-43a5-aeab-d851f4979281",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Isoetes bolanderi",
+"n": 23602
+}
+],
+"conifer": [
+{
+"f": "conifer-0.svg",
+"node": "Pinopsida",
+"uuid": "607b7266-3db6-4058-a612-d80d3201908c",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "John Merle Coulter (original illustration)",
+"specific": "Wielandiella angustifolia",
+"n": 13698
+},
+{
+"f": "conifer-1.svg",
+"node": "Pinopsida",
+"uuid": "b658b499-98cb-4679-aa6d-5d34bd41a203",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Dean Schnabel",
+"specific": "Lindleycladus sp.",
+"n": 5293
+},
+{
+"f": "conifer-2.svg",
+"node": "Pinopsida",
+"uuid": "16535285-cdf3-4bea-ab97-9d907bc61470",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Cycas media",
+"n": 37220
+},
+{
+"f": "conifer-3.svg",
+"node": "Pinopsida",
+"uuid": "67971386-bf17-4c2e-89ef-a3f4ad4668a3",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Cycas revoluta",
+"n": 71020
+}
+],
+"aster": [
+{
+"f": "aster-0.svg",
+"node": "Asteraceae",
+"uuid": "05a9b017-7828-496c-b921-8bdea66c601c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Senecio",
+"n": 3736
+},
+{
+"f": "aster-1.svg",
+"node": "Asteraceae",
+"uuid": "39335c0c-f879-4df6-90d5-e4f65d90d04e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Chamaemelum fuscatum",
+"n": 7770
+},
+{
+"f": "aster-2.svg",
+"node": "Asteraceae",
+"uuid": "774343db-3177-4d74-91ba-8d582866bf84",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Compositae",
+"n": 6226
+},
+{
+"f": "aster-3.svg",
+"node": "Asteraceae",
+"uuid": "3bb0d403-9480-4da1-aabf-e8e9bbe75fce",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Silphium laciniatum",
+"n": 42200
+},
+{
+"f": "aster-4.svg",
+"node": "Asteraceae",
+"uuid": "51abcbfe-852a-4eaf-82ee-8060301b108f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Wouter Koch",
+"specific": "Crepis paludosa",
+"n": 7273
+}
+],
+"orchid": [
+{
+"f": "orchid-0.svg",
+"node": "Orchidaceae",
+"uuid": "4128df49-da1c-4759-86c2-e4242acecbdf",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Platanthera bifolia",
+"n": 28125
+},
+{
+"f": "orchid-1.svg",
+"node": "Orchidaceae",
+"uuid": "87a22a98-d7b2-41ce-8cb0-25206dd9e37c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Gymnadenia conopsea",
+"n": 21219
+},
+{
+"f": "orchid-2.svg",
+"node": "Orchidaceae",
+"uuid": "707c09cc-93fd-4c5e-82e0-e2d338f25c11",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Cleistesiopsis divaricata",
+"n": 15161
+},
+{
+"f": "orchid-3.svg",
+"node": "Orchidaceae",
+"uuid": "7831dd49-5e24-43a2-81f9-b772e55cdfd1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Disa uniflora",
+"n": 3285
+},
+{
+"f": "orchid-4.svg",
+"node": "Orchidaceae",
+"uuid": "7c433da0-8b17-4c38-8849-a70dbca06b48",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Disa uniflora",
+"n": 2118
+}
+],
+"legume": [
+{
+"f": "legume-0.svg",
+"node": "Fabaceae",
+"uuid": "b2fed6ab-ea5d-4670-ad18-3d663aec68e4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Dave Merrills",
+"specific": "Glycine",
+"n": 2267
+},
+{
+"f": "legume-1.svg",
+"node": "Fabaceae",
+"uuid": "40c1a73c-1bec-49b8-b7f1-a95ca73899a7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Leguminosae",
+"n": 5767
+},
+{
+"f": "legume-2.svg",
+"node": "Fabaceae",
+"uuid": "6ec5cb77-9b4f-46cf-a184-fed1e4f29934",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mattia Menchetti",
+"specific": "Robinia pseudoacacia",
+"n": 35556
+},
+{
+"f": "legume-3.svg",
+"node": "Fabaceae",
+"uuid": "d3c3ef82-8d1e-4d32-a8f8-c90d51405124",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Chamaecrista fasciculata",
+"n": 18480
+},
+{
+"f": "legume-4.svg",
+"node": "Fabaceae",
+"uuid": "db0cf16e-193d-4ac8-8bd1-edbf0fcdb231",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Chamaecrista fasciculata",
+"n": 64070
+}
+],
+"grass": [
+{
+"f": "grass-0.svg",
+"node": "Poaceae",
+"uuid": "2af0a13e-69a8-4245-832e-ee3d981089b7",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Anomochloa marantoidea",
+"n": 18312
+},
+{
+"f": "grass-1.svg",
+"node": "Poaceae",
+"uuid": "449f7117-e618-4e9e-adf0-735886b5372f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Sorghastrum nutans",
+"n": 61102
+},
+{
+"f": "grass-2.svg",
+"node": "Poaceae",
+"uuid": "461f7280-3636-42c0-98fd-4fca668460c5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jonathan Wells",
+"specific": "Oryza sativa",
+"n": 8978
+},
+{
+"f": "grass-3.svg",
+"node": "Poaceae",
+"uuid": "705bfc5a-048c-48cf-9d30-e1991e3be100",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kanako Bessho-Uehara",
+"specific": "Oryza",
+"n": 1391
+},
+{
+"f": "grass-4.svg",
+"node": "Poaceae",
+"uuid": "bdae8ff7-6c00-4af9-8464-a44b3e6c65f9",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Oryza sativa",
+"n": 64414
+}
+],
+"rose": [
+{
+"f": "rose-0.svg",
+"node": "Rosaceae",
+"uuid": "7086d4fe-c37c-4901-b426-752851f4685c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Pablo Castro Sánchez-Bermejo",
+"specific": "Sorbus aucuparia",
+"n": 16776
+},
+{
+"f": "rose-1.svg",
+"node": "Rosaceae",
+"uuid": "f4ceba0c-b1a7-4c44-9cc9-e1c284041480",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Trent Sperry",
+"specific": "Dryas integrifolia",
+"n": 81503
+},
+{
+"f": "rose-2.svg",
+"node": "Rosaceae",
+"uuid": "29f553ac-bf42-41c5-941c-5b01b6a21edf",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Fragaria vesca",
+"n": 22335
+},
+{
+"f": "rose-3.svg",
+"node": "Rosaceae",
+"uuid": "60968c89-d123-479d-b40c-b4003bc025de",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Fragaria vesca",
+"n": 26270
+},
+{
+"f": "rose-4.svg",
+"node": "Rosaceae",
+"uuid": "7d0974be-1e74-45a0-b249-52bb6360e666",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Malus pumila",
+"n": 6674
+}
+],
+"arab": [
+{
+"f": "arab-0.svg",
+"node": "Arabidopsis",
+"uuid": "61096828-3b7c-4dcb-9a67-c4ac51c9c590",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Arabidopsis thaliana",
+"n": 9126
+},
+{
+"f": "arab-1.svg",
+"node": "Arabidopsis",
+"uuid": "7fb6a9de-0024-4e45-bb8d-1cc32fb2470f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jake Warner",
+"specific": "Arabidopsis thaliana var. thaliana",
+"n": 6132
+},
+{
+"f": "arab-2.svg",
+"node": "Arabidopsis",
+"uuid": "dce7a93f-e2a9-4a49-8248-00b95e41b8ef",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kanako Bessho-Uehara",
+"specific": "Arabidopsis thaliana",
+"n": 3348
+},
+{
+"f": "arab-3.svg",
+"node": "Arabidopsis",
+"uuid": "f20144d1-d243-4cca-aba2-24bce6c81d42",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Arabidopsis thaliana",
+"n": 12116
+}
+],
+"brass": [
+{
+"f": "brass-0.svg",
+"node": "Brassicaceae",
+"uuid": "61096828-3b7c-4dcb-9a67-c4ac51c9c590",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Arabidopsis thaliana",
+"n": 9126
+},
+{
+"f": "brass-1.svg",
+"node": "Brassicaceae",
+"uuid": "7fb6a9de-0024-4e45-bb8d-1cc32fb2470f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jake Warner",
+"specific": "Arabidopsis thaliana var. thaliana",
+"n": 6132
+},
+{
+"f": "brass-2.svg",
+"node": "Brassicaceae",
+"uuid": "dce7a93f-e2a9-4a49-8248-00b95e41b8ef",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kanako Bessho-Uehara",
+"specific": "Arabidopsis thaliana",
+"n": 3348
+},
+{
+"f": "brass-3.svg",
+"node": "Brassicaceae",
+"uuid": "f20144d1-d243-4cca-aba2-24bce6c81d42",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mason McNair",
+"specific": "Arabidopsis thaliana",
+"n": 12116
+},
+{
+"f": "brass-4.svg",
+"node": "Brassicaceae",
+"uuid": "1fcae6d4-4874-4fa2-9966-f9c6040bd6aa",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Michelle Stitzer",
+"specific": "Brassica rapa",
+"n": 14663
+}
+],
+"solan": [
+{
+"f": "solan-0.svg",
+"node": "Solanaceae",
+"uuid": "46eca6a3-9e8c-4198-bf6d-c650427a1ad8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Solanum lycopersicum",
+"n": 16262
+},
+{
+"f": "solan-1.svg",
+"node": "Solanaceae",
+"uuid": "64046749-f5ee-4071-9665-e17b0c9cafe7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Solanum lycopersicum",
+"n": 19202
+},
+{
+"f": "solan-2.svg",
+"node": "Solanaceae",
+"uuid": "a42dc5d8-5f66-4411-8a99-97fb56de3c70",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Solanum dulcamara",
+"n": 9452
+},
+{
+"f": "solan-3.svg",
+"node": "Solanaceae",
+"uuid": "697b29c2-ebe6-4f2b-993b-809cdd1358ba",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Capsicum annuum",
+"n": 18859
+},
+{
+"f": "solan-4.svg",
+"node": "Solanaceae",
+"uuid": "b6400f39-345a-4711-ab4f-92fd4e22cb1a",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Solanum dulcamara",
+"n": 24561
+}
+],
+"palm": [
+{
+"f": "palm-0.svg",
+"node": "Arecaceae",
+"uuid": "ec3604c4-768d-4db3-b228-726db07ed1a2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Caleb M. Gordon",
+"specific": "Sabal palmetto",
+"n": 58539
+},
+{
+"f": "palm-1.svg",
+"node": "Arecaceae",
+"uuid": "5862e8e1-66be-4a86-9a4b-2d29b1d2b1ff",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Washingtonia robusta",
+"n": 40417
+},
+{
+"f": "palm-2.svg",
+"node": "Arecaceae",
+"uuid": "764b89fa-331a-4ae4-afa1-f9c570930d98",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Sabal palmetto",
+"n": 78329
+}
+],
+"flower": [
+{
+"f": "flower-0.svg",
+"node": "Angiospermae",
+"uuid": "30049b3c-eb09-4459-a34e-1963e13e2711",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Amborella trichopoda",
+"n": 12295
+},
+{
+"f": "flower-1.svg",
+"node": "Angiospermae",
+"uuid": "806393bc-bda9-4667-8864-e37055b4c9ef",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Xylopia polyantha",
+"n": 4982
+},
+{
+"f": "flower-2.svg",
+"node": "Angiospermae",
+"uuid": "a8de1a33-dc71-48ef-82d5-9b654d674a01",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Hedyosmum cumbalense",
+"n": 21503
+},
+{
+"f": "flower-3.svg",
+"node": "Angiospermae",
+"uuid": "e7f06ccf-122f-4cc5-b655-1ecc141962a8",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Trithuria australis",
+"n": 6700
+},
+{
+"f": "flower-4.svg",
+"node": "Angiospermae",
+"uuid": "f1018513-e1c9-4807-afb8-3108368f2c69",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Aspidostemon",
+"n": 8803
+}
+],
+"porif": [
+{
+"f": "porif-0.svg",
+"node": "Porifera",
+"uuid": "0d580fdc-83f3-4860-8043-feb9deaf7a30",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Oscarella tuberculata",
+"n": 4194
+},
+{
+"f": "porif-1.svg",
+"node": "Porifera",
+"uuid": "0e5f8582-237b-4985-b8b9-243ed830ce35",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Archaeocyathus",
+"n": 1937
+},
+{
+"f": "porif-2.svg",
+"node": "Porifera",
+"uuid": "7db87e42-e09d-4d9c-b2f4-4ca15909ee9f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Corticium diamantense",
+"n": 3791
+},
+{
+"f": "porif-3.svg",
+"node": "Porifera",
+"uuid": "ee668106-362a-4342-bbe5-472e8900d358",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Plakina jani",
+"n": 3894
+},
+{
+"f": "porif-4.svg",
+"node": "Porifera",
+"uuid": "10f94189-315d-4b2f-a782-e5ab387dd28b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Staurocalyptus solidus",
+"n": 17961
+}
+],
+"antho": [
+{
+"f": "antho-0.svg",
+"node": "Anthozoa",
+"uuid": "0219fce6-63c5-4c77-93f3-78ef33f1852e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Darrin Schultz",
+"specific": "Metridium senile",
+"n": 11885
+},
+{
+"f": "antho-1.svg",
+"node": "Anthozoa",
+"uuid": "0f5491a8-5250-427b-8231-6bf71d600e6f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Guillaume Dera and Kurtis Wothe",
+"specific": "Actinia equina",
+"n": 19608
+},
+{
+"f": "antho-2.svg",
+"node": "Anthozoa",
+"uuid": "23e078d5-e7d3-42e6-b747-16345db5379c",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Anthozoa",
+"n": 3546
+}
+],
+"hydro": [
+{
+"f": "hydro-0.svg",
+"node": "Hydrozoa",
+"uuid": "12b88747-2892-454a-a882-c9c7e5f2c715",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Kanchi Nanjo",
+"specific": "Gonionemus vertens",
+"n": 19897
+},
+{
+"f": "hydro-1.svg",
+"node": "Hydrozoa",
+"uuid": "26c0169f-b4a2-4871-8b30-e00db6e5958d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Anthomedusae",
+"n": 7702
+},
+{
+"f": "hydro-2.svg",
+"node": "Hydrozoa",
+"uuid": "b11942ac-9e3f-42da-90f0-3c2179d42725",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kurtis Wothe and Giovanna Sainz",
+"specific": "Kephyes ovata",
+"n": 11228
+},
+{
+"f": "hydro-3.svg",
+"node": "Hydrozoa",
+"uuid": "35924297-33ae-41c4-81bc-7e0b1868bfde",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Halammohydra schulzei",
+"n": 16504
+},
+{
+"f": "hydro-4.svg",
+"node": "Hydrozoa",
+"uuid": "58c7c49d-ac96-456a-8c71-38848e6f1a55",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Haddock and Kurtis Wothe",
+"specific": "Bargmannia",
+"n": 16914
+}
+],
+"scypho": [
+{
+"f": "scypho-0.svg",
+"node": "Scyphozoa",
+"uuid": "6f25228d-34f6-4a84-b52d-ce03d3fcd152",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Chrysaora quinquecirrha",
+"n": 17014
+},
+{
+"f": "scypho-1.svg",
+"node": "Scyphozoa",
+"uuid": "6f477c6b-127b-45d6-b3fe-b90f8ba3e4e8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Caleb M. Gordon",
+"specific": "Mastigias papua",
+"n": 5702
+},
+{
+"f": "scypho-2.svg",
+"node": "Scyphozoa",
+"uuid": "839b9df7-c97f-444a-a611-95609e950960",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Walker Pett",
+"specific": "Discomedusae",
+"n": 7914
+},
+{
+"f": "scypho-3.svg",
+"node": "Scyphozoa",
+"uuid": "9ecd443a-dc7f-48f2-8ecf-33d73f24f1b7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Pelagia noctiluca",
+"n": 11906
+},
+{
+"f": "scypho-4.svg",
+"node": "Scyphozoa",
+"uuid": "bb8b9063-064c-4527-92f3-e2c852482c5d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Caleb M. Gordon",
+"specific": "Mastigias papua",
+"n": 3762
+}
+],
+"cteno": [
+{
+"f": "cteno-0.svg",
+"node": "Ctenophora",
+"uuid": "174f168e-f732-43bc-96fd-daec99b2ef02",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "S. Haddock",
+"specific": "Aulacoctena acuminata",
+"n": 2380
+},
+{
+"f": "cteno-1.svg",
+"node": "Ctenophora",
+"uuid": "22218407-421a-4086-9a51-f9aa22104253",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Haddock and Kurtis Wothe",
+"specific": "Hormiphora californensis",
+"n": 17787
+},
+{
+"f": "cteno-2.svg",
+"node": "Ctenophora",
+"uuid": "2420a40a-d027-4ebd-a44e-8e17352e68c2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Pleurobrachia pileus",
+"n": 28943
+},
+{
+"f": "cteno-3.svg",
+"node": "Ctenophora",
+"uuid": "3665278f-20e6-491c-b1a7-8daf6af441b7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "S. Haddock",
+"specific": "Lampea",
+"n": 2449
+},
+{
+"f": "cteno-4.svg",
+"node": "Ctenophora",
+"uuid": "59c3077b-6b18-4c2e-a198-79a6b14edc88",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "S. Haddock",
+"specific": "Bathyctena",
+"n": 2877
+}
+],
+"platy": [
+{
+"f": "platy-0.svg",
+"node": "Platyhelminthes",
+"uuid": "855071e2-5ee8-494c-bb74-3495a010999e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ludwik Gąsiorowski",
+"specific": "Macrostomum lignano",
+"n": 1612
+},
+{
+"f": "platy-1.svg",
+"node": "Platyhelminthes",
+"uuid": "b5cd9698-7ead-4934-920d-d9079bef6683",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ludwik Gąsiorowski",
+"specific": "Stenostomum brevipharyngium",
+"n": 1879
+},
+{
+"f": "platy-2.svg",
+"node": "Platyhelminthes",
+"uuid": "0cc58f4d-1725-4dda-bb56-096d58a38f4e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Prostheceraeus vittatus",
+"n": 3972
+},
+{
+"f": "platy-3.svg",
+"node": "Platyhelminthes",
+"uuid": "bf39ec93-3bf0-4365-8313-2395d7607fa0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ludwik Gąsiorowski",
+"specific": "Temnosewellia rouxi",
+"n": 3695
+},
+{
+"f": "platy-4.svg",
+"node": "Platyhelminthes",
+"uuid": "04b4a930-1a3d-469a-b23b-3015bb3caa5c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Markus A. Grohme",
+"specific": "Cercyra hastata",
+"n": 1262
+}
+],
+"elegans": [
+{
+"f": "elegans-0.svg",
+"node": "Caenorhabditis elegans",
+"uuid": "6334c9dd-900d-433b-be97-7c4e91e477b5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Taylor Medwig-Kinney",
+"specific": "Caenorhabditis elegans",
+"n": 1554
+},
+{
+"f": "elegans-1.svg",
+"node": "Caenorhabditis elegans",
+"uuid": "ea106315-b0c6-4ab8-a5a8-2671ee06c88d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Caleb M. Gordon",
+"specific": "Caenorhabditis elegans",
+"n": 1495
+},
+{
+"f": "elegans-2.svg",
+"node": "Caenorhabditis elegans",
+"uuid": "ec9e9684-3730-48a0-b0e5-d1c30d6c842c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Caenorhabditis elegans",
+"n": 1868
+},
+{
+"f": "elegans-3.svg",
+"node": "Caenorhabditis elegans",
+"uuid": "d6af4346-e56c-4f3d-84c7-fba921a293f1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Bob Goldstein, Vectorization:Jake Warner",
+"specific": "Caenorhabditis elegans",
+"n": 4291
+}
+],
+"nemat": [
+{
+"f": "nemat-0.svg",
+"node": "Nematoda",
+"uuid": "3c60fbfb-5722-4248-94f0-23f841030294",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ryan Cupo",
+"specific": "Trichinella",
+"n": 3124
+},
+{
+"f": "nemat-1.svg",
+"node": "Nematoda",
+"uuid": "6334c9dd-900d-433b-be97-7c4e91e477b5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Taylor Medwig-Kinney",
+"specific": "Caenorhabditis elegans",
+"n": 1554
+},
+{
+"f": "nemat-2.svg",
+"node": "Nematoda",
+"uuid": "90a62454-9ab9-48b8-a75c-82ec7a85011c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Pristionchus pacificus",
+"n": 2339
+},
+{
+"f": "nemat-3.svg",
+"node": "Nematoda",
+"uuid": "b1146efb-589e-4046-8370-c712f7494377",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kamil S. Jaron",
+"specific": "Pratylenchus",
+"n": 2407
+},
+{
+"f": "nemat-4.svg",
+"node": "Nematoda",
+"uuid": "ea106315-b0c6-4ab8-a5a8-2671ee06c88d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Caleb M. Gordon",
+"specific": "Caenorhabditis elegans",
+"n": 1495
+}
+],
+"annel": [
+{
+"f": "annel-0.svg",
+"node": "Annelida",
+"uuid": "2dee030d-9f6d-4bab-87c4-c46869839b30",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Scott Hartman",
+"specific": "Annelida",
+"n": 7778
+},
+{
+"f": "annel-1.svg",
+"node": "Annelida",
+"uuid": "9c317e78-b548-4da6-add7-7009ea6ea16c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Sipunculus nudus",
+"n": 2292
+},
+{
+"f": "annel-2.svg",
+"node": "Annelida",
+"uuid": "168fc619-fbf7-4e9c-b0bd-5d66b2135fe1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Eduardo Silva",
+"specific": "Nephasoma pellucidum pellucidum",
+"n": 10220
+},
+{
+"f": "annel-3.svg",
+"node": "Annelida",
+"uuid": "1d133e83-c034-45de-8037-330ce64c6ad5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Themiste",
+"n": 5243
+},
+{
+"f": "annel-4.svg",
+"node": "Annelida",
+"uuid": "25dedc20-e85c-4c4c-83af-5c4e1b38c841",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Paraspidosiphon levis",
+"n": 2023
+}
+],
+"rotif": [
+{
+"f": "rotif-0.svg",
+"node": "Rotifera",
+"uuid": "4f672a2f-0ddd-4298-9562-d198b8cf39cb",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Seison annulatus",
+"n": 4532
+},
+{
+"f": "rotif-1.svg",
+"node": "Rotifera",
+"uuid": "b13e3802-3767-491e-bcab-6bb5de206b5c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Paraseison annulatus",
+"n": 2619
+},
+{
+"f": "rotif-2.svg",
+"node": "Rotifera",
+"uuid": "3042a73d-353d-4191-811f-9b12f57c958c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Cristina Guijarro",
+"specific": "Philodinidae",
+"n": 2976
+},
+{
+"f": "rotif-3.svg",
+"node": "Rotifera",
+"uuid": "4afa1e37-fbc6-4d60-a8e1-2ec4ee0efbb2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Fernando Carezzano",
+"specific": "Philodinidae",
+"n": 29856
+},
+{
+"f": "rotif-4.svg",
+"node": "Rotifera",
+"uuid": "6ee7496a-4c9c-4c98-9f1f-facf424878bc",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Palaeacanthocephala",
+"n": 2259
+}
+],
+"tardi": [
+{
+"f": "tardi-0.svg",
+"node": "Tardigrada",
+"uuid": "0957b8c0-a052-4f7d-a1ac-95f2179c6582",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Fernando Carezzano",
+"specific": "Tardigrada",
+"n": 14960
+},
+{
+"f": "tardi-1.svg",
+"node": "Tardigrada",
+"uuid": "a9d22f46-16fd-47c4-85b4-96611a3a4660",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Kenneth W. Cooper",
+"specific": "Beorn leggi",
+"n": 6580
+},
+{
+"f": "tardi-2.svg",
+"node": "Tardigrada",
+"uuid": "101e02e9-fff4-4b05-ab88-563ce4a4cb65",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Batillipes noerrevangi",
+"n": 14750
+},
+{
+"f": "tardi-3.svg",
+"node": "Tardigrada",
+"uuid": "6afe93c4-d04f-4b1b-80da-7997ce40574e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Macrobiotus hufelandi",
+"n": 8089
+},
+{
+"f": "tardi-4.svg",
+"node": "Tardigrada",
+"uuid": "b1b277bb-416a-4cdc-a07c-7e31d970b293",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Birgit Lang",
+"specific": "Isohypsibius dastychi",
+"n": 5900
+}
+],
+"gastro": [
+{
+"f": "gastro-0.svg",
+"node": "Gastropoda",
+"uuid": "06f288ac-a5dc-4404-bba7-02f2d9098b08",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Tauana J. Cunha",
+"specific": "Bothropoma pilula",
+"n": 10413
+},
+{
+"f": "gastro-1.svg",
+"node": "Gastropoda",
+"uuid": "3244258c-e93a-497b-8f37-ac008e574c44",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Alexandra Hahn",
+"specific": "Littorina littorea",
+"n": 2203
+},
+{
+"f": "gastro-2.svg",
+"node": "Gastropoda",
+"uuid": "4e939fd4-390f-441a-8c7a-a0e39b72fdee",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Felix Vaux and Steven A. Trewick",
+"specific": "Placostylus ambagiosus",
+"n": 4434
+},
+{
+"f": "gastro-3.svg",
+"node": "Gastropoda",
+"uuid": "6c2e67f0-14e7-4ba0-ba73-2420cacfa9a3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Tauana J. Cunha",
+"specific": "Tricolia pullus",
+"n": 3387
+},
+{
+"f": "gastro-4.svg",
+"node": "Gastropoda",
+"uuid": "9c17f9fa-11bd-4d99-9e14-80eca4a12108",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Tauana J. Cunha",
+"specific": "Tegula fasciata",
+"n": 2750
+}
+],
+"bival": [
+{
+"f": "bival-0.svg",
+"node": "Bivalvia",
+"uuid": "04990095-2aea-4982-9b6d-412b2d16536b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Katie S. Collins",
+"specific": "Yoldiella phillipiana",
+"n": 1013
+},
+{
+"f": "bival-1.svg",
+"node": "Bivalvia",
+"uuid": "183f29c5-acd2-4315-b45f-b3b7e3941c11",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Katie S. Collins",
+"specific": "Yoldia limatula",
+"n": 1142
+},
+{
+"f": "bival-2.svg",
+"node": "Bivalvia",
+"uuid": "1f642924-527d-4bed-ba22-a2621e60791d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Katie S. Collins",
+"specific": "Yoldia myalis",
+"n": 1113
+},
+{
+"f": "bival-3.svg",
+"node": "Bivalvia",
+"uuid": "2f00a3c0-4061-4079-995f-d464a75bc026",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Katie S. Collins",
+"specific": "Acila (Acila) vigilia",
+"n": 1187
+},
+{
+"f": "bival-4.svg",
+"node": "Bivalvia",
+"uuid": "31c6a07b-f479-4c94-a10f-ab4da513fa8f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Katie S. Collins",
+"specific": "Acila (Truncacila) castrensis",
+"n": 1077
+}
+],
+"cephal": [
+{
+"f": "cephal-0.svg",
+"node": "Cephalopoda",
+"uuid": "8f7c46e0-ed5e-455f-b5ae-68168151d01d",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Antonov",
+"specific": "Cassinoceras",
+"n": 6840
+},
+{
+"f": "cephal-1.svg",
+"node": "Cephalopoda",
+"uuid": "e4f767a3-9cdc-4a14-a456-1afc400e54db",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Orthocerida",
+"n": 7618
+},
+{
+"f": "cephal-2.svg",
+"node": "Cephalopoda",
+"uuid": "e61fea5e-5bfc-4544-b8a9-40c4c916d22f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Orthocerida",
+"n": 2632
+},
+{
+"f": "cephal-3.svg",
+"node": "Cephalopoda",
+"uuid": "b7711515-acd1-47af-b56f-57209755de16",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Dean Schnabel",
+"specific": "Pseudaganides franconicus",
+"n": 4917
+},
+{
+"f": "cephal-4.svg",
+"node": "Cephalopoda",
+"uuid": "18123696-8bde-49ee-9a72-10e607a09918",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Nautilus",
+"n": 4360
+}
+],
+"coleo": [
+{
+"f": "coleo-0.svg",
+"node": "Coleoptera",
+"uuid": "f8c4e148-3f5f-4a0c-ae7f-f0374fdc7c90",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Takahashi (modified by T. Michael Keesey)",
+"specific": "Tenomerga mucida",
+"n": 3523
+},
+{
+"f": "coleo-1.svg",
+"node": "Coleoptera",
+"uuid": "07cbdb20-25a4-4caa-9a2a-f35dd39d2939",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Joel Vikberg Wernström",
+"specific": "Triamyxa coprolithica",
+"n": 7332
+},
+{
+"f": "coleo-2.svg",
+"node": "Coleoptera",
+"uuid": "35bb269c-5ff2-48c1-a002-a6bf8d9e8eef",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Birgit Lang",
+"specific": "Cantharis rustica",
+"n": 6766
+},
+{
+"f": "coleo-3.svg",
+"node": "Coleoptera",
+"uuid": "74e85bf0-e705-4512-9e53-be48e39251eb",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Dytiscus latissimus",
+"n": 8183
+},
+{
+"f": "coleo-4.svg",
+"node": "Coleoptera",
+"uuid": "bb5b780b-9e32-4a65-b6b7-d81f2a8757a6",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Chauliognathus marginatus",
+"n": 9540
+}
+],
+"lepid": [
+{
+"f": "lepid-0.svg",
+"node": "Lepidoptera",
+"uuid": "0fde2bb6-0472-4273-bf46-2d6073fa8fbc",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Curtis (modified by T. Michael Keesey)",
+"specific": "Eriocephala calthella",
+"n": 7084
+},
+{
+"f": "lepid-1.svg",
+"node": "Lepidoptera",
+"uuid": "065734f1-db68-4925-81fb-5d44c363b60d",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Neopseustis calliglauca",
+"n": 12720
+},
+{
+"f": "lepid-2.svg",
+"node": "Lepidoptera",
+"uuid": "0416cb50-2c82-42ac-bd17-ef1b6800ef65",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Hepialus virescens",
+"n": 19252
+},
+{
+"f": "lepid-3.svg",
+"node": "Lepidoptera",
+"uuid": "6b638ebb-14fc-4f13-b7aa-2213d3f24231",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jaakko Pohjoismäki",
+"specific": "Nemophora metallica",
+"n": 16518
+},
+{
+"f": "lepid-4.svg",
+"node": "Lepidoptera",
+"uuid": "1e78dce6-3e89-402e-a185-258a433e45ab",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kamil S. Jaron",
+"specific": "Tinea pellionella",
+"n": 7123
+}
+],
+"ants": [
+{
+"f": "ants-0.svg",
+"node": "Formicidae",
+"uuid": "f4d28481-3b28-4cdb-9877-9b9d4f07e5f2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Martialis heureka",
+"n": 13380
+},
+{
+"f": "ants-1.svg",
+"node": "Formicidae",
+"uuid": "565a2de1-d040-4424-b995-5ed58cdf7c96",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Paraponera clavata",
+"n": 28608
+},
+{
+"f": "ants-2.svg",
+"node": "Formicidae",
+"uuid": "028577c7-8fb7-4c0e-83ee-5f8035c6e3df",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "[unknown]",
+"specific": "Doryloformicia",
+"n": 6782
+},
+{
+"f": "ants-3.svg",
+"node": "Formicidae",
+"uuid": "39180ed8-1568-4d7c-a910-502eacfe93fa",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kamil S. Jaron",
+"specific": "Doryloformicia",
+"n": 6959
+},
+{
+"f": "ants-4.svg",
+"node": "Formicidae",
+"uuid": "45ccedd3-d5cb-42e8-b158-7e027ab1ff22",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Leptanilla swani",
+"n": 10239
+}
+],
+"bees": [
+{
+"f": "bees-0.svg",
+"node": "Apis mellifera",
+"uuid": "5fdc4327-2881-4664-9e42-f176d95568c9",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kamil S. Jaron",
+"specific": "Apis mellifera",
+"n": 4886
+},
+{
+"f": "bees-1.svg",
+"node": "Apis mellifera",
+"uuid": "956cf95f-9cbd-459b-a457-c80ba19877a4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Adrian Reich",
+"specific": "Apis mellifera",
+"n": 35105
+},
+{
+"f": "bees-2.svg",
+"node": "Apis mellifera",
+"uuid": "b199a5f5-20c4-4cc9-9c54-1b51578c2487",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mattia Menchetti",
+"specific": "Apis mellifera",
+"n": 4914
+},
+{
+"f": "bees-3.svg",
+"node": "Apis mellifera",
+"uuid": "d98ca79d-443e-466b-b78e-c8a6f8ecfa40",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kamil S. Jaron",
+"specific": "Apis mellifera",
+"n": 6251
+},
+{
+"f": "bees-4.svg",
+"node": "Apis mellifera",
+"uuid": "f551f54e-1e17-4b0e-985c-74d34a53cb63",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lubna Maherally",
+"specific": "Apis mellifera",
+"n": 26489
+}
+],
+"hymen": [
+{
+"f": "hymen-0.svg",
+"node": "Vespidae",
+"uuid": "10daab45-21e7-4d2a-97e0-9809e0a3eb5b",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Richard J. Harris",
+"specific": "Vespula vulgaris",
+"n": 5609
+},
+{
+"f": "hymen-1.svg",
+"node": "Vespidae",
+"uuid": "4f616714-d7c9-41fa-963e-bac8c1932623",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Vespula germanica",
+"n": 8437
+},
+{
+"f": "hymen-2.svg",
+"node": "Vespidae",
+"uuid": "4fa3aca4-fc78-4083-9846-2fb6ae54caaa",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Vespula alascensis",
+"n": 9237
+},
+{
+"f": "hymen-3.svg",
+"node": "Vespidae",
+"uuid": "5b949e58-449a-4cec-830a-ba45f9f4cd3d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Polistes metricus",
+"n": 11662
+},
+{
+"f": "hymen-4.svg",
+"node": "Vespidae",
+"uuid": "0b6328d8-d32b-4a9a-96fd-47590a113d68",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Vespula maculifrons",
+"n": 10231
+}
+],
+"droso": [
+{
+"f": "droso-0.svg",
+"node": "Drosophila melanogaster",
+"uuid": "31aba24a-a797-42bb-9601-5227d0dc8f75",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jonathan Wells",
+"specific": "Sophophora melanogaster",
+"n": 7542
+},
+{
+"f": "droso-1.svg",
+"node": "Drosophila melanogaster",
+"uuid": "58eda733-f5dd-4a4d-8008-c85a333570b0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Sophophora melanogaster",
+"n": 5410
+},
+{
+"f": "droso-2.svg",
+"node": "Drosophila melanogaster",
+"uuid": "ad12a5fb-11ef-41e8-abeb-32f5a933bf0f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Sophophora melanogaster",
+"n": 12409
+},
+{
+"f": "droso-3.svg",
+"node": "Drosophila melanogaster",
+"uuid": "b5160ba3-ad86-4123-92a7-1c55122f4a6c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kamil S. Jaron",
+"specific": "Sophophora melanogaster",
+"n": 31942
+},
+{
+"f": "droso-4.svg",
+"node": "Drosophila melanogaster",
+"uuid": "c5564abf-a920-4ee3-a6a1-02c4eca1a671",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Sophophora melanogaster",
+"n": 10239
+}
+],
+"mosq": [
+{
+"f": "mosq-0.svg",
+"node": "Culicidae",
+"uuid": "2edad460-707a-43ec-8e55-aff82435116e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Livio Ruzzante",
+"specific": "Culicidae",
+"n": 16432
+},
+{
+"f": "mosq-1.svg",
+"node": "Culicidae",
+"uuid": "558127d5-4e77-41b3-8d4b-6eb7d7deeb9c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Livio Ruzzante, modified by T. Michael Keesey",
+"specific": "Anopheles",
+"n": 22480
+},
+{
+"f": "mosq-2.svg",
+"node": "Culicidae",
+"uuid": "56156723-69fb-481f-ba65-24211aa37cc9",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Livio Ruzzante, modified by T. Michael Keesey",
+"specific": "Culicidae",
+"n": 13588
+},
+{
+"f": "mosq-3.svg",
+"node": "Culicidae",
+"uuid": "6110fcb4-b6af-45fa-8a1e-9d7d7c34af5f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Livio Ruzzante",
+"specific": "Anopheles",
+"n": 28977
+},
+{
+"f": "mosq-4.svg",
+"node": "Culicidae",
+"uuid": "e718e93a-cc07-44a1-b4b9-1418a91c0a1f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lubna Maherally",
+"specific": "Anopheles gambiae",
+"n": 9311
+}
+],
+"dipt": [
+{
+"f": "dipt-0.svg",
+"node": "Diptera",
+"uuid": "802c2e12-aa46-40e7-9e6c-d7c5399e8aae",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Diptera",
+"n": 8199
+},
+{
+"f": "dipt-1.svg",
+"node": "Diptera",
+"uuid": "4114f782-f642-461b-a4af-d6ee2a490b24",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kamil S. Jaron",
+"specific": "Ptychoptera tibialis",
+"n": 23270
+},
+{
+"f": "dipt-2.svg",
+"node": "Diptera",
+"uuid": "5162b09a-bc95-4d52-90de-7994bdb5da68",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Michael Day",
+"specific": "Tipula",
+"n": 5303
+},
+{
+"f": "dipt-3.svg",
+"node": "Diptera",
+"uuid": "60075264-6a3c-43dd-aaa9-d6a52b88556a",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Blepharicera fasciata",
+"n": 9534
+},
+{
+"f": "dipt-4.svg",
+"node": "Diptera",
+"uuid": "95334c7d-a71e-4346-b044-8e5fdc26f650",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Deuterophlebia mirabilis",
+"n": 9333
+}
+],
+"hemip": [
+{
+"f": "hemip-0.svg",
+"node": "Hemiptera",
+"uuid": "032731c4-dfac-4b1b-875f-8918ecfbf859",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Metcalfa pruinosa",
+"n": 3240
+},
+{
+"f": "hemip-1.svg",
+"node": "Hemiptera",
+"uuid": "34d0f2a2-0c4e-43a9-9b7c-cbe3c569c106",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Lycorma delicatula",
+"n": 5621
+},
+{
+"f": "hemip-2.svg",
+"node": "Hemiptera",
+"uuid": "408b5725-338f-48b6-b57f-2317797752cb",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Christoph Schomburg",
+"specific": "Diaphorina citri",
+"n": 18386
+},
+{
+"f": "hemip-3.svg",
+"node": "Hemiptera",
+"uuid": "46061d50-8723-404e-8493-09eb7df34046",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Lycorma delicatula",
+"n": 3350
+},
+{
+"f": "hemip-4.svg",
+"node": "Hemiptera",
+"uuid": "acee8e2b-0c48-4869-9d1c-cc0ce96334a4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ludwik Gąsiorowski",
+"specific": "Nilaparvata lugens",
+"n": 4845
+}
+],
+"ortho": [
+{
+"f": "ortho-0.svg",
+"node": "Orthoptera",
+"uuid": "791a3515-d248-44f9-9914-71d77d166e31",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Elcanidae",
+"n": 63419
+},
+{
+"f": "ortho-1.svg",
+"node": "Orthoptera",
+"uuid": "12cb2220-8537-492c-996b-c68311e509aa",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lucas Denadai de Campos",
+"specific": "Oecanthus",
+"n": 4781
+},
+{
+"f": "ortho-2.svg",
+"node": "Orthoptera",
+"uuid": "e96984ba-d01e-4569-b507-8abdc382fb30",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lucas Denadai de Campos",
+"specific": "Tafalisca elongata",
+"n": 10413
+},
+{
+"f": "ortho-3.svg",
+"node": "Orthoptera",
+"uuid": "1690cd12-3cb6-48ae-a9b7-92a22ce7516f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Tetrigidae",
+"n": 4553
+},
+{
+"f": "ortho-4.svg",
+"node": "Orthoptera",
+"uuid": "50eb0080-39a6-4a7d-8ca4-736244301c7d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Matthew Speight",
+"specific": "Deinacrida heteracantha",
+"n": 21367
+}
+],
+"odon": [
+{
+"f": "odon-0.svg",
+"node": "Odonata",
+"uuid": "00415ca0-dbca-4312-b871-840fe1c7031b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Caleb M. Gordon",
+"specific": "Megaloprepus caerulatus",
+"n": 13603
+},
+{
+"f": "odon-1.svg",
+"node": "Odonata",
+"uuid": "371dccbd-688f-462c-b337-a5c17561158b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lisa Nicvert",
+"specific": "Platycnemis pennipes",
+"n": 4901
+},
+{
+"f": "odon-2.svg",
+"node": "Odonata",
+"uuid": "516df51a-adc7-4cfc-86b9-9954698bd5ed",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lisa Nicvert",
+"specific": "Ischnura elegans",
+"n": 5657
+},
+{
+"f": "odon-3.svg",
+"node": "Odonata",
+"uuid": "a0a3e4a6-13c9-440f-bc85-39368020d6bc",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Coenagrionidae",
+"n": 10191
+},
+{
+"f": "odon-4.svg",
+"node": "Odonata",
+"uuid": "6edfb75e-5217-499a-bffe-4c692679b001",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mathieu Pélissié",
+"specific": "Erythromma najas",
+"n": 78683
+}
+],
+"blatt": [
+{
+"f": "blatt-0.svg",
+"node": "Blattodea",
+"uuid": "b2e26249-80be-441b-8648-4c0361892ee0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Blattella germanica",
+"n": 10982
+},
+{
+"f": "blatt-1.svg",
+"node": "Blattodea",
+"uuid": "04cfa0a6-3c8d-418c-99cb-12fb88c00fe0",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Thomas Hegna",
+"specific": "Periplaneta americana",
+"n": 14081
+},
+{
+"f": "blatt-2.svg",
+"node": "Blattodea",
+"uuid": "70e5f7b9-007e-4ca0-b512-be5e9c5918b8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Caleb M. Gordon",
+"specific": "Periplaneta americana",
+"n": 10210
+},
+{
+"f": "blatt-3.svg",
+"node": "Blattodea",
+"uuid": "d12e5426-6021-4419-a09e-9e87b586fb50",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Ignacio Bolívar y Urrutia",
+"specific": "Spelaeoblatta gestroi",
+"n": 26925
+},
+{
+"f": "blatt-4.svg",
+"node": "Blattodea",
+"uuid": "c44be6d9-6398-4753-84db-9609760fd37c",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Mastotermes darwiniensis",
+"n": 11993
+}
+],
+"spider": [
+{
+"f": "spider-0.svg",
+"node": "Araneae",
+"uuid": "882a9d18-5724-44a9-b439-1b2686339a00",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Liphistius desultor",
+"n": 34011
+},
+{
+"f": "spider-1.svg",
+"node": "Araneae",
+"uuid": "08065c1f-1383-4299-a99c-7aeddac72504",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Idiommata iridescens",
+"n": 9167
+},
+{
+"f": "spider-2.svg",
+"node": "Araneae",
+"uuid": "59d388a8-d80b-4052-8dbb-c7f4ae87e977",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Aliatypus californicus",
+"n": 89722
+},
+{
+"f": "spider-3.svg",
+"node": "Araneae",
+"uuid": "95908e68-8d10-4f48-91a2-b0d7d85c4c2d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Atrax sutherlandi",
+"n": 26153
+},
+{
+"f": "spider-4.svg",
+"node": "Araneae",
+"uuid": "fa4e2eda-4509-419a-9237-c330a54fa541",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Atrax robustus",
+"n": 8947
+}
+],
+"acari": [
+{
+"f": "acari-0.svg",
+"node": "Acari",
+"uuid": "17172a50-685f-4f39-a0d1-c0495e33a2d0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Rachel Shoop",
+"specific": "Arrenurus pseudocylindratus",
+"n": 9543
+},
+{
+"f": "acari-1.svg",
+"node": "Acari",
+"uuid": "1e1fe0a0-94a1-4b5c-a6c0-1399f3b9e429",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Acarus siro",
+"n": 21913
+},
+{
+"f": "acari-2.svg",
+"node": "Acari",
+"uuid": "3799d18b-da9e-4ce8-b3c4-590b54eb432c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Acarus siro",
+"n": 37847
+},
+{
+"f": "acari-3.svg",
+"node": "Acari",
+"uuid": "43cc809b-9a17-4954-b2a3-3491bdccf067",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Shyamal",
+"specific": "Alloptes crassipes",
+"n": 25789
+},
+{
+"f": "acari-4.svg",
+"node": "Acari",
+"uuid": "eb778df9-a98e-4b14-9aad-06ad8f9b2223",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kamil S. Jaron",
+"specific": "Hypochthonius rufulus",
+"n": 4629
+}
+],
+"scorp": [
+{
+"f": "scorp-0.svg",
+"node": "Scorpiones",
+"uuid": "36072751-75da-4d9b-8170-547aa3efbb96",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Shyamal",
+"specific": "Scorpio indicus",
+"n": 48403
+},
+{
+"f": "scorp-1.svg",
+"node": "Scorpiones",
+"uuid": "7742cd64-4c67-443c-942c-fdf1c2681adf",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Dean Schnabel",
+"specific": "Protoischnurus axelrodor",
+"n": 6942
+},
+{
+"f": "scorp-2.svg",
+"node": "Scorpiones",
+"uuid": "b97a045d-3f9c-4f86-af90-2c177a1f94ee",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Caleb M. Gordon",
+"specific": "Paruroctonus boreus",
+"n": 9525
+},
+{
+"f": "scorp-3.svg",
+"node": "Scorpiones",
+"uuid": "19022130-eca4-452c-b0c6-5fde820d2d10",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Christoph Schomburg",
+"specific": "Centruroides",
+"n": 5898
+},
+{
+"f": "scorp-4.svg",
+"node": "Scorpiones",
+"uuid": "eb5e879d-4e92-47af-8818-ad5fef33d3c3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Mesobuthus longichelus",
+"n": 10287
+}
+],
+"decap": [
+{
+"f": "decap-0.svg",
+"node": "Decapoda",
+"uuid": "68922290-f613-4409-af5d-d7fefbb055b1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Histioteuthis heteropsis",
+"n": 6913
+},
+{
+"f": "decap-1.svg",
+"node": "Decapoda",
+"uuid": "938a7ea7-5262-4bbb-85ba-cb39181002f0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Todarodes pacificus",
+"n": 10091
+},
+{
+"f": "decap-2.svg",
+"node": "Decapoda",
+"uuid": "90449630-774d-48dc-b16c-912b69825dee",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Pyroteuthis margaritifera",
+"n": 6056
+},
+{
+"f": "decap-3.svg",
+"node": "Decapoda",
+"uuid": "0d1bc552-6b1c-4bca-aaa2-a1da19760dea",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Taningia danae",
+"n": 8245
+},
+{
+"f": "decap-4.svg",
+"node": "Decapoda",
+"uuid": "28df5e71-9e1f-4eff-976e-efe245b440c2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Becky Barnes and Kurtis Wothe",
+"specific": "Illex illecebrosus",
+"n": 8053
+}
+],
+"copep": [
+{
+"f": "copep-0.svg",
+"node": "Copepoda",
+"uuid": "be9c4ede-4f33-4800-a202-4c73f493b5e6",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Platycopia perplexa",
+"n": 13223
+},
+{
+"f": "copep-1.svg",
+"node": "Copepoda",
+"uuid": "03d2b502-f7d4-40a9-8be8-b31210286be8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Niall McGinty",
+"specific": "Temora",
+"n": 11671
+},
+{
+"f": "copep-2.svg",
+"node": "Copepoda",
+"uuid": "105eb7d2-fb59-4620-9efb-69f127dd8e36",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Calanus finmarchicus",
+"n": 24709
+},
+{
+"f": "copep-3.svg",
+"node": "Copepoda",
+"uuid": "37ce365e-8628-42b8-ba84-6f4a5c4c3221",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Alexandra Hahn",
+"specific": "Eurytemora affinis",
+"n": 9564
+},
+{
+"f": "copep-4.svg",
+"node": "Copepoda",
+"uuid": "4c12e539-ce0e-469a-a37b-3ffec48b03f7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Elodie Jacob",
+"specific": "Metridia longa longa",
+"n": 4294
+}
+],
+"myria": [
+{
+"f": "myria-0.svg",
+"node": "Myriapoda",
+"uuid": "2926352b-fedc-475a-8ea2-a9f0093a53d9",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Pauropus huxleyi",
+"n": 14809
+},
+{
+"f": "myria-1.svg",
+"node": "Myriapoda",
+"uuid": "8239930a-8d3f-4f4b-be78-9d7fe64108af",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Scutigeridae",
+"n": 13995
+},
+{
+"f": "myria-2.svg",
+"node": "Myriapoda",
+"uuid": "c55c8c1f-5d7b-4696-baad-a25d809a6d04",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Scutigerella immaculata",
+"n": 12356
+},
+{
+"f": "myria-3.svg",
+"node": "Myriapoda",
+"uuid": "e10fed5f-426f-4345-a710-1046e00903c4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Gemma Martínez-Redondo",
+"specific": "Scutigerella immaculata",
+"n": 6117
+},
+{
+"f": "myria-4.svg",
+"node": "Myriapoda",
+"uuid": "e23d4b14-1e0a-423f-9b45-95118abdf07b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Pearson Scott Foresman (original drawing), Yan Wong",
+"specific": "Scutigeridae",
+"n": 14311
+}
+],
+"echin": [
+{
+"f": "echin-0.svg",
+"node": "Echinodermata",
+"uuid": "847d1b28-3304-4700-a919-9b8e97f902fd",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Villebrunaster thorali",
+"n": 8694
+},
+{
+"f": "echin-1.svg",
+"node": "Echinodermata",
+"uuid": "8fc04095-b0d1-4b32-87b7-ef92d29a0ab8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Hudsonaster incomptus",
+"n": 5955
+},
+{
+"f": "echin-2.svg",
+"node": "Echinodermata",
+"uuid": "dbd79114-efe1-4860-b1b2-5e3c4b0bf165",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Encrinaster",
+"n": 10508
+},
+{
+"f": "echin-3.svg",
+"node": "Echinodermata",
+"uuid": "e1bfc57f-9c0b-4edb-aa64-d1b6a8907962",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Prionocidaris bispinosa",
+"n": 26510
+},
+{
+"f": "echin-4.svg",
+"node": "Echinodermata",
+"uuid": "e5da6b25-f72b-43b5-ba79-3b8b9933116f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Prionocidaris baculosa",
+"n": 13229
+}
+],
+"tunic": [
+{
+"f": "tunic-0.svg",
+"node": "Tunicata",
+"uuid": "c45cbdd1-754a-4e4d-a553-74576fce02d9",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Kanchi Nanjo",
+"specific": "Oikopleura dioica",
+"n": 3158
+},
+{
+"f": "tunic-1.svg",
+"node": "Tunicata",
+"uuid": "ebb9f3d3-09d2-47cb-8516-4718c20babf9",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "S.Martini",
+"specific": "Larvacea",
+"n": 3803
+},
+{
+"f": "tunic-2.svg",
+"node": "Tunicata",
+"uuid": "ec0d3ca0-999b-45b5-bed9-b79d7a06af9f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Josep Marti Solans",
+"specific": "Oikopleura dioica",
+"n": 2652
+},
+{
+"f": "tunic-3.svg",
+"node": "Tunicata",
+"uuid": "28b687c3-8364-45f3-81c4-839903e84824",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Felix Vaux",
+"specific": "Ascidiacea",
+"n": 2786
+},
+{
+"f": "tunic-4.svg",
+"node": "Tunicata",
+"uuid": "4693ff49-dc1f-4254-a036-e14623a953f3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Ciona intestinalis",
+"n": 4443
+}
+],
+"shark": [
+{
+"f": "shark-0.svg",
+"node": "Selachimorpha",
+"uuid": "76d77c63-d04e-4667-846d-0e80db46c654",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Birgit Lang",
+"specific": "Scyliorhinus canicula",
+"n": 2886
+},
+{
+"f": "shark-1.svg",
+"node": "Selachimorpha",
+"uuid": "bc7ec772-8701-4f8b-95d8-a43e561e3952",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "M Kolmann",
+"specific": "Heptranchias perlo",
+"n": 4423
+},
+{
+"f": "shark-2.svg",
+"node": "Selachimorpha",
+"uuid": "24944a75-1699-41fd-88e8-55e0376c0945",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Heterodontus japonicus",
+"n": 3255
+},
+{
+"f": "shark-3.svg",
+"node": "Selachimorpha",
+"uuid": "32efa9f3-ab7a-4c4b-b301-efdbf9f9a2cb",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Brachaelurus",
+"n": 2658
+},
+{
+"f": "shark-4.svg",
+"node": "Selachimorpha",
+"uuid": "fb7b9158-2db4-40f9-a3cc-646a1241f289",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Heptranchias perlo",
+"n": 1902
+}
+],
+"zebra": [
+{
+"f": "zebra-0.svg",
+"node": "Danio rerio",
+"uuid": "587ac038-c69e-4f3e-a7a8-8bb0e538fa5b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Danio rerio",
+"n": 3404
+},
+{
+"f": "zebra-1.svg",
+"node": "Danio rerio",
+"uuid": "591e0439-e61c-4a4a-8dba-ab2de87091d0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Chuanixn Yu",
+"specific": "Danio rerio",
+"n": 6839
+},
+{
+"f": "zebra-2.svg",
+"node": "Danio rerio",
+"uuid": "90ab7ff7-3554-4840-bf42-57c6379d1700",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Danio rerio",
+"n": 2433
+},
+{
+"f": "zebra-3.svg",
+"node": "Danio rerio",
+"uuid": "81212c7b-fa96-49f9-8272-4c963c900717",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Danio rerio",
+"n": 1526
+},
+{
+"f": "zebra-4.svg",
+"node": "Danio rerio",
+"uuid": "b0f8ea05-2d6b-4f48-a96b-c7501284265c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Caleb M. Gordon",
+"specific": "Danio rerio",
+"n": 2812
+}
+],
+"cypri": [
+{
+"f": "cypri-0.svg",
+"node": "Cypriniformes",
+"uuid": "01eecfaa-1cee-474d-8842-2431d126a3f7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Douglas Teles da Rosa",
+"specific": "Tanichthys albonubes",
+"n": 2543
+},
+{
+"f": "cypri-1.svg",
+"node": "Cypriniformes",
+"uuid": "01f82781-789d-484d-9f52-453347e06898",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Carlos Cano-Barbacil",
+"specific": "Alburnus alburnus",
+"n": 3324
+},
+{
+"f": "cypri-2.svg",
+"node": "Cypriniformes",
+"uuid": "02974d7f-f93c-4c59-b847-3b080368c168",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Carlos Cano-Barbacil",
+"specific": "Pseudochondrostoma duriense",
+"n": 1966
+},
+{
+"f": "cypri-3.svg",
+"node": "Cypriniformes",
+"uuid": "66674c55-bafe-4dae-ae9a-3f84d7d7fd8a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "S. Ginot",
+"specific": "Squalius cephalus",
+"n": 2227
+},
+{
+"f": "cypri-4.svg",
+"node": "Cypriniformes",
+"uuid": "35dac003-e0f9-4f52-970c-2c42d5efb719",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Carlos Cano-Barbacil",
+"specific": "Tinca tinca",
+"n": 2903
+}
+],
+"catf": [
+{
+"f": "catf-0.svg",
+"node": "Siluriformes",
+"uuid": "ae1d3ca5-f6d9-49dd-a431-e1bea5a3bdf3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey (vector) and Stuart Halliday (photograph)",
+"specific": "Corydoras aeneus",
+"n": 5208
+},
+{
+"f": "catf-1.svg",
+"node": "Siluriformes",
+"uuid": "224c8085-5535-449d-9ad6-535500e7e822",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "J. H. Richard",
+"specific": "Nematogenys inermis",
+"n": 3846
+},
+{
+"f": "catf-2.svg",
+"node": "Siluriformes",
+"uuid": "4317e447-87bb-42b9-94bc-8c910afdbe4b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Carlos Cano-Barbacil",
+"specific": "Ictalurus punctatus",
+"n": 5553
+},
+{
+"f": "catf-3.svg",
+"node": "Siluriformes",
+"uuid": "6a920565-e1fc-43f0-952a-83b0243ee97a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lily Hughes",
+"specific": "Ameiurus",
+"n": 2739
+},
+{
+"f": "catf-4.svg",
+"node": "Siluriformes",
+"uuid": "7cb387d7-9b23-4e5c-a007-2d938339cb8a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Carlos Cano-Barbacil",
+"specific": "Silurus glanis",
+"n": 2078
+}
+],
+"salmo": [
+{
+"f": "salmo-0.svg",
+"node": "Salmonidae",
+"uuid": "af8e51f1-6bd8-4c09-8ab0-e7d0c364d2d2",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Salmo trutta",
+"n": 2577
+},
+{
+"f": "salmo-1.svg",
+"node": "Salmonidae",
+"uuid": "c5afd25a-e93a-4606-8f35-5994a94decb9",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Coregonus albula",
+"n": 2540
+},
+{
+"f": "salmo-2.svg",
+"node": "Salmonidae",
+"uuid": "1df5b970-3302-4e5b-8df1-a3d9fb5744d3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Oncorhynchus mykiss",
+"n": 6893
+},
+{
+"f": "salmo-3.svg",
+"node": "Salmonidae",
+"uuid": "23a7d09d-4a4d-4ad5-ad07-49a6b59a7fba",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Carlos Cano-Barbacil",
+"specific": "Salmo trutta",
+"n": 3508
+},
+{
+"f": "salmo-4.svg",
+"node": "Salmonidae",
+"uuid": "2b26fca9-33c3-42e3-9704-b569ecb165a0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Thymallus thymallus",
+"n": 2660
+}
+],
+"bony": [
+{
+"f": "bony-0.svg",
+"node": "Actinopterygii",
+"uuid": "7360374f-8860-44c5-b74b-af53ca1a8af4",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "R. H. Traquair",
+"specific": "Palaeoniscum freieslebeni",
+"n": 2458
+},
+{
+"f": "bony-1.svg",
+"node": "Actinopterygii",
+"uuid": "eb90a37c-e34b-438c-864e-e669c738397c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "YellowPanda2001",
+"specific": "Ptycholepis bollensis",
+"n": 4152
+},
+{
+"f": "bony-2.svg",
+"node": "Actinopterygii",
+"uuid": "ec628c63-be72-4faf-a588-e979a95ebb63",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Fidji Berio",
+"specific": "Polypterus senegalus",
+"n": 3128
+},
+{
+"f": "bony-3.svg",
+"node": "Actinopterygii",
+"uuid": "6b1cea8d-376e-401f-bb2c-e41bfabceeca",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Arthur Smith Woodward",
+"specific": "Chondrosteus acipenseroides",
+"n": 6823
+},
+{
+"f": "bony-4.svg",
+"node": "Actinopterygii",
+"uuid": "6d16ae40-b1b2-4b67-a161-2fd1eb7b0024",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Polypterus bichir bichir",
+"n": 6125
+}
+],
+"xeno": [
+{
+"f": "xeno-0.svg",
+"node": "Xenopus",
+"uuid": "ece07f70-61bc-47e2-afb3-3aa6965f414f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Xenopus laevis",
+"n": 4464
+},
+{
+"f": "xeno-1.svg",
+"node": "Xenopus",
+"uuid": "f5da128a-480f-4bb9-a3b7-83d891983f6b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Xenopus laevis",
+"n": 2790
+}
+],
+"frog": [
+{
+"f": "frog-0.svg",
+"node": "Anura",
+"uuid": "c387bde8-a9de-4101-928b-e99f2a7a33e5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jose Carlos Arenas-Monroy",
+"specific": "Leiopelma archeyi",
+"n": 6210
+},
+{
+"f": "frog-1.svg",
+"node": "Anura",
+"uuid": "ee39605f-ab69-4789-a0ee-97535c768644",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Beth Reinke",
+"specific": "Bombina pachypus",
+"n": 3080
+},
+{
+"f": "frog-2.svg",
+"node": "Anura",
+"uuid": "6440f20b-da7b-4caf-bafb-60861e46af63",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jose Carlos Arenas-Monroy",
+"specific": "Ascaphus truei",
+"n": 35328
+},
+{
+"f": "frog-3.svg",
+"node": "Anura",
+"uuid": "b6c5409f-abce-4221-b084-c8ae30157e68",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Silurana tropicalis",
+"n": 6230
+},
+{
+"f": "frog-4.svg",
+"node": "Anura",
+"uuid": "bf17dd78-044d-4219-9a7c-2e5c46ad70f9",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Chuanixn Yu",
+"specific": "Silurana tropicalis",
+"n": 12788
+}
+],
+"salam": [
+{
+"f": "salam-0.svg",
+"node": "Caudata",
+"uuid": "d1644001-d86d-4541-9501-295a873aed2a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "zoosnow",
+"specific": "Onychodactylus fischeri",
+"n": 5579
+},
+{
+"f": "salam-1.svg",
+"node": "Caudata",
+"uuid": "f00121ab-a5c5-4bb4-8b88-51bd16122916",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Mattia Menchetti / Yan Wong",
+"specific": "Caudata",
+"n": 3848
+},
+{
+"f": "salam-2.svg",
+"node": "Caudata",
+"uuid": "f8556ac8-b536-418a-8a68-0ce22d33f4d6",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Francesco Cerini",
+"specific": "Salamandrina perspicillata",
+"n": 6128
+},
+{
+"f": "salam-3.svg",
+"node": "Caudata",
+"uuid": "2ceb333b-e712-4932-9757-1366cb12ba8e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jose Carlos Arenas-Monroy",
+"specific": "Rhyacotriton variegatus",
+"n": 11963
+},
+{
+"f": "salam-4.svg",
+"node": "Caudata",
+"uuid": "4c0abb14-1b44-490e-80e6-effa0d067394",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Neurergus kaiseri",
+"n": 4081
+}
+],
+"caec": [
+{
+"f": "caec-0.svg",
+"node": "Gymnophiona",
+"uuid": "ac0368c5-05ad-4b01-bf0c-c5bc7cf85203",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jose Carlos Arenas-Monroy",
+"specific": "Chikila gaiduwani",
+"n": 3511
+},
+{
+"f": "caec-1.svg",
+"node": "Gymnophiona",
+"uuid": "b2588f45-1947-4dc8-ba4f-31eaa10710e8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jose Carlos Arenas-Monroy",
+"specific": "Dermophis mexicanus",
+"n": 20175
+},
+{
+"f": "caec-2.svg",
+"node": "Gymnophiona",
+"uuid": "3af2605e-49a6-46d3-a9b1-32042629dfac",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Yan Wong from illustration by Charles Orbigny",
+"specific": "Siphonops annulatus",
+"n": 27742
+},
+{
+"f": "caec-3.svg",
+"node": "Gymnophiona",
+"uuid": "8e1b16b2-2192-4201-8f1d-bf987bd87123",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Chuanixn Yu",
+"specific": "Microcaecilia unicolor",
+"n": 9214
+},
+{
+"f": "caec-4.svg",
+"node": "Gymnophiona",
+"uuid": "fe8e712f-7ac4-4af8-a604-20e626c1bbc3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ryan Santos Soledade",
+"specific": "Siphonops annulatus",
+"n": 2595
+}
+],
+"lizard": [
+{
+"f": "lizard-0.svg",
+"node": "Lacertilia",
+"uuid": "02811a3f-1a4f-4bbf-b4bb-b9ad7b60ecc0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Gopal Murali",
+"specific": "Sphenomorphus dussumieri",
+"n": 6172
+},
+{
+"f": "lizard-1.svg",
+"node": "Lacertilia",
+"uuid": "052598ed-fbc9-4eac-8123-f5a0dcda37a5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jose Carlos Arenas-Monroy",
+"specific": "Alopoglossus festae",
+"n": 7862
+},
+{
+"f": "lizard-2.svg",
+"node": "Lacertilia",
+"uuid": "0e2a08ed-13a1-4b9e-a047-ef4045e7d88f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kailah Thorn & Ben King",
+"specific": "Egernia saxatilis",
+"n": 24325
+},
+{
+"f": "lizard-3.svg",
+"node": "Lacertilia",
+"uuid": "18af6753-2f5b-49d2-a28d-4cc1b7deaf6f",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Gustav Mützel",
+"specific": "Lacerta agilis",
+"n": 5774
+},
+{
+"f": "lizard-4.svg",
+"node": "Lacertilia",
+"uuid": "2a319da4-c2f9-4056-afec-a20f4cef16e6",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jose Carlos Arenas-Monroy",
+"specific": "Pholidobolus vertebralis",
+"n": 7873
+}
+],
+"snake": [
+{
+"f": "snake-0.svg",
+"node": "Serpentes",
+"uuid": "3ae24c5c-e831-4704-a30c-eab42fb6b246",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Liotyphlops beui",
+"n": 4606
+},
+{
+"f": "snake-1.svg",
+"node": "Serpentes",
+"uuid": "68721107-d9ec-4ff0-9747-07e0d098b10f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jessica Tingle",
+"specific": "Afrotyphlops schlegelii",
+"n": 1905
+},
+{
+"f": "snake-2.svg",
+"node": "Serpentes",
+"uuid": "73bbff9f-ddea-4478-b32b-27ba61327a30",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jessica Tingle",
+"specific": "Anilios endoterus",
+"n": 2428
+},
+{
+"f": "snake-3.svg",
+"node": "Serpentes",
+"uuid": "1f115cd0-96b2-4f3c-b9c7-3f3f88dd3231",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Alex Slavenko",
+"specific": "Eryx jaculus",
+"n": 3065
+},
+{
+"f": "snake-4.svg",
+"node": "Serpentes",
+"uuid": "d0e063f0-d918-4c42-acce-de4495330297",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Michele Tobias",
+"specific": "Eryx jaculus",
+"n": 2393
+}
+],
+"turtle": [
+{
+"f": "turtle-0.svg",
+"node": "Testudines",
+"uuid": "215dda48-68c5-4f1c-893f-6eb00155d5fa",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Dean Schnabel",
+"specific": "Araripemys arturi",
+"n": 5581
+},
+{
+"f": "turtle-1.svg",
+"node": "Testudines",
+"uuid": "820a5ef2-3e99-4335-9522-4b5af1746c17",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Phrynops hilarii",
+"n": 5313
+},
+{
+"f": "turtle-2.svg",
+"node": "Testudines",
+"uuid": "8a1555eb-8be3-4b91-8db2-e1d725303041",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Chelodina longicollis",
+"n": 2786
+},
+{
+"f": "turtle-3.svg",
+"node": "Testudines",
+"uuid": "9ac0eb45-d161-41b4-a89e-f32092004ab6",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "François-Louis PELISSIER",
+"specific": "Foxemys mechinorum",
+"n": 21474
+},
+{
+"f": "turtle-4.svg",
+"node": "Testudines",
+"uuid": "75fcb75e-fc29-4e0d-a8ab-715e10017a60",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Dermatemys mawii",
+"n": 4428
+}
+],
+"croc": [
+{
+"f": "croc-0.svg",
+"node": "Crocodylia",
+"uuid": "dffda000-77cb-4251-b837-0cd2ab21ed5b",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "B Kimmel",
+"specific": "Crocodylia",
+"n": 4022
+},
+{
+"f": "croc-1.svg",
+"node": "Crocodylia",
+"uuid": "00fe034c-1703-4705-b9c8-8910afee38ff",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Matthew Speight",
+"specific": "Crocodylus suchus",
+"n": 4935
+},
+{
+"f": "croc-2.svg",
+"node": "Crocodylia",
+"uuid": "23acd0aa-c8b0-41d4-b625-3ddc132d1dfd",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jose Carlos Arenas-Monroy",
+"specific": "Crocodylus moreletii",
+"n": 7818
+},
+{
+"f": "croc-3.svg",
+"node": "Crocodylia",
+"uuid": "7a18bb0b-2583-462b-ab94-16f3404073c0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "An Ignorant Atheist",
+"specific": "Alligatoridae",
+"n": 1780
+},
+{
+"f": "croc-4.svg",
+"node": "Crocodylia",
+"uuid": "eefc0a4d-24b5-4c91-b687-8bd28c414295",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Alligator mississippiensis",
+"n": 6558
+}
+],
+"passer": [
+{
+"f": "passer-0.svg",
+"node": "Passeriformes",
+"uuid": "1844043e-f24a-4a9c-a45d-dafeb787316f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Sayornis phoebe",
+"n": 4619
+},
+{
+"f": "passer-1.svg",
+"node": "Passeriformes",
+"uuid": "1a7e182f-b3a0-448b-8121-29d6bb70bc35",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Contopus virens",
+"n": 5436
+},
+{
+"f": "passer-2.svg",
+"node": "Passeriformes",
+"uuid": "420c0aff-f49e-472e-99d6-d9dee5b17889",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Edwin Price",
+"specific": "Cinclodes patagonicus",
+"n": 4520
+},
+{
+"f": "passer-3.svg",
+"node": "Passeriformes",
+"uuid": "67cee496-ef9b-484a-96f8-2dd4c5898800",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Edwin Price",
+"specific": "Pseudopipra pipra",
+"n": 3084
+},
+{
+"f": "passer-4.svg",
+"node": "Passeriformes",
+"uuid": "70a769d7-ae01-495e-a56d-7889cafdeb88",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Tyrannus tyrannus",
+"n": 5046
+}
+],
+"chick": [
+{
+"f": "chick-0.svg",
+"node": "Gallus gallus",
+"uuid": "2de1c95c-7e1f-429b-9c08-17f0a27d176f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Gallus gallus domesticus",
+"n": 6127
+},
+{
+"f": "chick-1.svg",
+"node": "Gallus gallus",
+"uuid": "aff847b0-ecbd-4d41-98ce-665921a6d96e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Gallus gallus domesticus",
+"n": 5011
+},
+{
+"f": "chick-2.svg",
+"node": "Gallus gallus",
+"uuid": "f16a316c-6580-4cc0-b6b5-fd2e895ba225",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Gallus gallus domesticus",
+"n": 5657
+}
+],
+"galli": [
+{
+"f": "galli-0.svg",
+"node": "Galliformes",
+"uuid": "a93b67a0-15d5-4835-938b-212928ec6901",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Ortalis cinereiceps",
+"n": 3538
+},
+{
+"f": "galli-1.svg",
+"node": "Galliformes",
+"uuid": "f6acc01b-3de7-4428-b503-e12343418c7a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Rachel T Mason",
+"specific": "Leipoa ocellata",
+"n": 3610
+},
+{
+"f": "galli-2.svg",
+"node": "Galliformes",
+"uuid": "04316546-fd53-4755-bced-c13dd35c1754",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Pelagornis chilensis",
+"n": 2862
+},
+{
+"f": "galli-3.svg",
+"node": "Galliformes",
+"uuid": "14269801-89fe-405c-a425-2286c54ee60d",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Arborophila hyperythra",
+"n": 4633
+},
+{
+"f": "galli-4.svg",
+"node": "Galliformes",
+"uuid": "975d7f04-bb6e-4a0f-ace0-87a289ff7328",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Reichenbach",
+"specific": "Tropicoperdix charltonii",
+"n": 4792
+}
+],
+"anser": [
+{
+"f": "anser-0.svg",
+"node": "Anseriformes",
+"uuid": "c9ac51dc-abfe-4903-ac40-e47359e6e266",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Paakniwatavis grandei",
+"n": 6614
+},
+{
+"f": "anser-1.svg",
+"node": "Anseriformes",
+"uuid": "0e613b47-88c6-4652-98d2-a7659e97b77a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Dromornithidae",
+"n": 4013
+},
+{
+"f": "anser-2.svg",
+"node": "Anseriformes",
+"uuid": "bf174702-5676-4767-b1e8-ab85fdb2c92b",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Edouard Traviés",
+"specific": "Chauna chavaria",
+"n": 11134
+},
+{
+"f": "anser-3.svg",
+"node": "Anseriformes",
+"uuid": "e470e9bc-869f-46f7-885a-cac1dc724b32",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Neville William Cayley",
+"specific": "Anseranas semipalmata",
+"n": 5287
+},
+{
+"f": "anser-4.svg",
+"node": "Anseriformes",
+"uuid": "76e7ec55-7205-49ef-85f7-fd842350306c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kai Caspar",
+"specific": "Dendrocygna viduata",
+"n": 2681
+}
+],
+"parrot": [
+{
+"f": "parrot-0.svg",
+"node": "Psittaciformes",
+"uuid": "6c7791bf-88fd-4077-bca1-1b5d0d7786c3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Matías Muñoz",
+"specific": "Nestor notabilis",
+"n": 5376
+},
+{
+"f": "parrot-1.svg",
+"node": "Psittaciformes",
+"uuid": "b985eefe-7873-437b-93b6-e06673df564c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Nestor notabilis",
+"n": 5062
+},
+{
+"f": "parrot-2.svg",
+"node": "Psittaciformes",
+"uuid": "07a8ddc3-6440-4ca8-80e6-ccdaa988a968",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Amazona aestiva",
+"n": 2833
+},
+{
+"f": "parrot-3.svg",
+"node": "Psittaciformes",
+"uuid": "2236b809-b54a-45a2-932f-47b2ca4b8b7e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Cacatua sulphurea",
+"n": 4441
+},
+{
+"f": "parrot-4.svg",
+"node": "Psittaciformes",
+"uuid": "7ae5a12e-85ea-4395-9529-de821b92f74c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Hugo Gruson",
+"specific": "Agapornis roseicollis",
+"n": 3615
+}
+],
+"shore": [
+{
+"f": "shore-0.svg",
+"node": "Charadriiformes",
+"uuid": "8cec794d-6310-4ead-927c-5994dd487270",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Cristian Gutierrez-Ibanez",
+"specific": "Glareola isabella",
+"n": 3424
+},
+{
+"f": "shore-1.svg",
+"node": "Charadriiformes",
+"uuid": "16c51a06-21bd-4e34-9f71-d7eea73124d8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Arenaria interpres",
+"n": 4336
+},
+{
+"f": "shore-2.svg",
+"node": "Charadriiformes",
+"uuid": "3813ebf5-b823-4f08-b05c-076fa09426e5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Edwin Price",
+"specific": "Calidris pugnax",
+"n": 3686
+},
+{
+"f": "shore-3.svg",
+"node": "Charadriiformes",
+"uuid": "416ec8c6-0ed1-4c9f-b4a4-8c1ef6496e84",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Turnix sylvaticus lepurana",
+"n": 6083
+},
+{
+"f": "shore-4.svg",
+"node": "Charadriiformes",
+"uuid": "5f7d45ec-63e6-4248-bf4b-c1c73fa51016",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Anous minutus",
+"n": 3435
+}
+],
+"bird": [
+{
+"f": "bird-0.svg",
+"node": "Strigiformes",
+"uuid": "b4f3d9fb-4b03-4cba-89ee-039256936b6a",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "John Gould & Henry C. Richter",
+"specific": "Phodilus badius",
+"n": 4266
+},
+{
+"f": "bird-1.svg",
+"node": "Strigiformes",
+"uuid": "04974d78-9b2c-4011-ba96-5c79e6d49bc5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Rachel T Mason",
+"specific": "Ninox strenua",
+"n": 2414
+},
+{
+"f": "bird-2.svg",
+"node": "Strigiformes",
+"uuid": "22f0b01e-0605-44b0-905f-b1c8d6817817",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Rachel T Mason",
+"specific": "Ninox strenua",
+"n": 6680
+},
+{
+"f": "bird-3.svg",
+"node": "Strigiformes",
+"uuid": "4e35207e-a75a-4518-8eca-1d574eebfbb4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Athene noctua",
+"n": 3060
+},
+{
+"f": "bird-4.svg",
+"node": "Strigiformes",
+"uuid": "51cabb5c-f165-4a5a-b129-877cbdaabc3c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Robert Cooke",
+"specific": "Ornimegalonyx gigas",
+"n": 2730
+}
+],
+"mouse": [
+{
+"f": "mouse-0.svg",
+"node": "Mus musculus",
+"uuid": "36dc0476-ae7d-49ed-85c4-220139930bfc",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Cagri CEVRIM",
+"specific": "Mus musculus",
+"n": 5293
+},
+{
+"f": "mouse-1.svg",
+"node": "Mus musculus",
+"uuid": "6b2b98f6-f879-445f-9ac2-2c2563157025",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Madeleine Price Ball",
+"specific": "Mus musculus domesticus",
+"n": 4231
+},
+{
+"f": "mouse-2.svg",
+"node": "Mus musculus",
+"uuid": "92989e35-4e68-4a2d-b3a2-191ba9da671a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Daniel Jaron",
+"specific": "Mus musculus",
+"n": 2630
+},
+{
+"f": "mouse-3.svg",
+"node": "Mus musculus",
+"uuid": "b1e0d893-a8e2-48e9-9850-4045d29ec2be",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Mus musculus",
+"n": 3996
+},
+{
+"f": "mouse-4.svg",
+"node": "Mus musculus",
+"uuid": "c8f71c27-71db-4b34-ac2d-e97fea8762cf",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jiro Wada",
+"specific": "Mus musculus",
+"n": 1895
+}
+],
+"rat": [
+{
+"f": "rat-0.svg",
+"node": "Rattus norvegicus",
+"uuid": "43bb7956-1630-4ef4-928e-f129c5722f20",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Rattus norvegicus",
+"n": 6775
+},
+{
+"f": "rat-1.svg",
+"node": "Rattus norvegicus",
+"uuid": "6b8ecf3f-a5c2-4ca4-adbc-1c7280c380d4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Arcadia Science",
+"specific": "Rattus norvegicus",
+"n": 3735
+},
+{
+"f": "rat-2.svg",
+"node": "Rattus norvegicus",
+"uuid": "53f8f372-adc0-4247-bc66-0075e241fc95",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ryan Cupo",
+"specific": "Rattus norvegicus",
+"n": 2979
+},
+{
+"f": "rat-3.svg",
+"node": "Rattus norvegicus",
+"uuid": "e889e7f1-cc0b-4e00-aea1-e289a650dd1c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Rattus norvegicus",
+"n": 5329
+}
+],
+"rodent": [
+{
+"f": "rodent-0.svg",
+"node": "Sciuridae",
+"uuid": "bf4c4b44-44b1-461e-b8b6-837e4c5def9f",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Joseph Smit",
+"specific": "Sciurillus pusillus",
+"n": 15730
+},
+{
+"f": "rodent-1.svg",
+"node": "Sciuridae",
+"uuid": "dad08fea-5263-4f57-a37b-c27cbe0eb9a5",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Tamiasciurus hudsonicus",
+"n": 7279
+},
+{
+"f": "rodent-2.svg",
+"node": "Sciuridae",
+"uuid": "fb1951fc-deac-4e4b-ab75-a9ffaf299243",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kai Caspar",
+"specific": "Callosciurus prevostii",
+"n": 17244
+},
+{
+"f": "rodent-3.svg",
+"node": "Sciuridae",
+"uuid": "6997107a-287b-4c0f-956a-d527ba5e0868",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Pteromys volans",
+"n": 4175
+},
+{
+"f": "rodent-4.svg",
+"node": "Sciuridae",
+"uuid": "ad8efb1e-2875-40d6-ade8-585e8c2d6d6e",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Petaurista leucogenys",
+"n": 8785
+}
+],
+"bat": [
+{
+"f": "bat-0.svg",
+"node": "Chiroptera",
+"uuid": "0d386ce5-28e2-407c-b985-c1aac350bd1a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Rhinolophus hipposideros",
+"n": 5912
+},
+{
+"f": "bat-1.svg",
+"node": "Chiroptera",
+"uuid": "78213f34-703a-4730-87c9-fdc933a3e00b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Asellia tridens",
+"n": 3901
+},
+{
+"f": "bat-2.svg",
+"node": "Chiroptera",
+"uuid": "bcc27c65-924f-4149-bd39-585a1f8b5fb4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Macroderma gigas",
+"n": 5245
+},
+{
+"f": "bat-3.svg",
+"node": "Chiroptera",
+"uuid": "bfe2f90b-136c-4199-9552-9f85287df468",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lucas Damásio",
+"specific": "Chiroptera",
+"n": 2462
+},
+{
+"f": "bat-4.svg",
+"node": "Chiroptera",
+"uuid": "78e236f9-eeda-4082-87cc-c64802bb0974",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Nyctalus noctula",
+"n": 2759
+}
+],
+"human": [
+{
+"f": "human-0.svg",
+"node": "Homo sapiens",
+"uuid": "9c6af553-390c-4bdd-baeb-6992cbc540b1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Homo rhodesiensis rhodesiensis",
+"n": 15892
+},
+{
+"f": "human-1.svg",
+"node": "Homo sapiens",
+"uuid": "f36c3c31-8b66-4413-a39f-a2b2b422e7ff",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Homo antecessor",
+"n": 10846
+},
+{
+"f": "human-2.svg",
+"node": "Homo sapiens",
+"uuid": "f46f28c7-b3da-485e-9af0-9839b63138e0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Homo longi",
+"n": 7365
+},
+{
+"f": "human-3.svg",
+"node": "Homo sapiens",
+"uuid": "1e3a5ba7-aeef-458e-9f08-cb10d3c896b8",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Homo neanderthalensis neanderthalensis",
+"n": 11478
+},
+{
+"f": "human-4.svg",
+"node": "Homo sapiens",
+"uuid": "312a3222-7e8d-4fe0-91e7-2923dde20389",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Homo neanderthalensis neanderthalensis",
+"n": 9738
+}
+],
+"primate": [
+{
+"f": "primate-0.svg",
+"node": "Hominidae",
+"uuid": "2a2c6c1f-bdb8-464b-bcf5-5f02d9a5ec87",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Lufengpithecus wushanensis",
+"n": 16625
+},
+{
+"f": "primate-1.svg",
+"node": "Hominidae",
+"uuid": "e8909a95-ecef-4836-b484-8bfaaefd4cfc",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Ouranopithecus macedoniensis",
+"n": 14710
+},
+{
+"f": "primate-2.svg",
+"node": "Hominidae",
+"uuid": "16735c42-c7d7-4394-a2c5-9493129cdf1c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Sahelanthropus tchadensis",
+"n": 17538
+},
+{
+"f": "primate-3.svg",
+"node": "Hominidae",
+"uuid": "d6a9de50-8a0d-4e9c-88ee-3c8abf0dc931",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Orrorin tugenensis",
+"n": 9179
+},
+{
+"f": "primate-4.svg",
+"node": "Hominidae",
+"uuid": "e9140149-f586-470a-86ce-fa6689b86d7a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Indopithecus giganteus",
+"n": 8933
+}
+],
+"dog": [
+{
+"f": "dog-0.svg",
+"node": "Canis lupus familiaris",
+"uuid": "6f3ebbc6-be53-4216-b45b-946f7984669b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Canis familiaris familiaris",
+"n": 15815
+},
+{
+"f": "dog-1.svg",
+"node": "Canis lupus familiaris",
+"uuid": "04d035a5-e667-434e-95d1-1df6747b8e91",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Canis familiaris familiaris",
+"n": 6701
+},
+{
+"f": "dog-2.svg",
+"node": "Canis lupus familiaris",
+"uuid": "1a9332fc-aeac-43ae-a318-80acbf89b662",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Canis familiaris familiaris",
+"n": 8890
+},
+{
+"f": "dog-3.svg",
+"node": "Canis lupus familiaris",
+"uuid": "43b85f5e-589c-454b-96af-e9388402f84a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Canis familiaris familiaris",
+"n": 4204
+},
+{
+"f": "dog-4.svg",
+"node": "Canis lupus familiaris",
+"uuid": "4d83a0cd-cf06-4a32-9a5a-0a6b644158c1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "David Orr",
+"specific": "Canis familiaris familiaris",
+"n": 4520
+}
+],
+"cat": [
+{
+"f": "cat-0.svg",
+"node": "Felis catus",
+"uuid": "08db8ea0-95b9-4729-8bdb-ee03f86f8464",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Felis lybica",
+"n": 5043
+},
+{
+"f": "cat-1.svg",
+"node": "Felis catus",
+"uuid": "23cd6aa4-9587-4a2e-8e26-de42885004c9",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "David Orr",
+"specific": "Felis lybica catus",
+"n": 2201
+},
+{
+"f": "cat-2.svg",
+"node": "Felis catus",
+"uuid": "43290123-0eb4-45dd-87d8-ddb6f3899abb",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Felis lybica catus",
+"n": 7488
+},
+{
+"f": "cat-3.svg",
+"node": "Felis catus",
+"uuid": "481a9659-5cbb-4087-b8a7-9eb85c8311d2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Felis lybica catus",
+"n": 10629
+},
+{
+"f": "cat-4.svg",
+"node": "Felis catus",
+"uuid": "7595ad05-226a-4c84-9e13-8d7787a2e707",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Felis lybica catus",
+"n": 3085
+}
+],
+"carni": [
+{
+"f": "carni-0.svg",
+"node": "Panthera",
+"uuid": "34e482b4-ebf4-41ca-8565-d6745a0de272",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "An Ignorant Atheist",
+"specific": "Panthera",
+"n": 1736
+},
+{
+"f": "carni-1.svg",
+"node": "Panthera",
+"uuid": "c5362c8a-0c93-41f5-9d4d-674dbe231318",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Panthera onca",
+"n": 4517
+},
+{
+"f": "carni-2.svg",
+"node": "Panthera",
+"uuid": "cb44ff49-165e-4c97-9a94-98f512dda64f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Panthera uncia",
+"n": 4384
+},
+{
+"f": "carni-3.svg",
+"node": "Panthera",
+"uuid": "f55a2c9f-c106-4dbb-97a8-63bc76e1c8fb",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Panthera zdanskyi",
+"n": 4579
+},
+{
+"f": "carni-4.svg",
+"node": "Panthera",
+"uuid": "47fa6a39-4e55-46f9-a767-d2fb2befe8a9",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Panthera gombaszogensis",
+"n": 4365
+}
+],
+"cattle": [
+{
+"f": "cattle-0.svg",
+"node": "Bos taurus",
+"uuid": "415714b4-859c-4d1c-9ce0-9e1081613df7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Bos primigenius taurus",
+"n": 6090
+},
+{
+"f": "cattle-1.svg",
+"node": "Bos taurus",
+"uuid": "87a491b1-8c8c-4e3b-a7ed-8d7399b7c51a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Bos primigenius indicus",
+"n": 8261
+},
+{
+"f": "cattle-2.svg",
+"node": "Bos taurus",
+"uuid": "8a2d5863-cd6c-4158-a164-d62e789c2210",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Bos primigenius taurus",
+"n": 4286
+},
+{
+"f": "cattle-3.svg",
+"node": "Bos taurus",
+"uuid": "938008ab-0501-4c4d-88c5-fee17189ead3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Tracy A. Heath",
+"specific": "Bos primigenius taurus",
+"n": 5030
+},
+{
+"f": "cattle-4.svg",
+"node": "Bos taurus",
+"uuid": "9ce6352d-597c-409c-bc31-7cc60b8e1134",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "An Ignorant Atheist",
+"specific": "Bos primigenius taurus",
+"n": 1509
+}
+],
+"pig": [
+{
+"f": "pig-0.svg",
+"node": "Sus scrofa",
+"uuid": "3d8acaf6-4355-491e-8e86-4a411b53b98b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Sus scrofa",
+"n": 8550
+},
+{
+"f": "pig-1.svg",
+"node": "Sus scrofa",
+"uuid": "5cf39625-0de7-4ffe-a28f-9c88670af448",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kai Caspar",
+"specific": "Sus scrofa",
+"n": 11046
+},
+{
+"f": "pig-2.svg",
+"node": "Sus scrofa",
+"uuid": "87047da1-b40e-4b31-8492-4db262f129f5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Sus scrofa",
+"n": 4194
+},
+{
+"f": "pig-3.svg",
+"node": "Sus scrofa",
+"uuid": "008d6d88-d1be-470a-8c70-73625c3fb4fb",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Sus scrofa domestica",
+"n": 4670
+},
+{
+"f": "pig-4.svg",
+"node": "Sus scrofa",
+"uuid": "216ee85d-1696-49ae-a62c-d1da6fef06fc",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Sus scrofa domestica",
+"n": 3467
+}
+],
+"sheep": [
+{
+"f": "sheep-0.svg",
+"node": "Ovis aries",
+"uuid": "cd7c624f-d93d-45fb-86a3-052885af2471",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Laura Barbero-Palacios",
+"specific": "Ovis aries",
+"n": 11808
+},
+{
+"f": "sheep-1.svg",
+"node": "Ovis aries",
+"uuid": "14012740-e356-464b-b84d-fa6c4a0b34a9",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Katy Lawler",
+"specific": "Ovis aries",
+"n": 3922
+},
+{
+"f": "sheep-2.svg",
+"node": "Ovis aries",
+"uuid": "d9c0cddb-6f19-4570-94f4-60316d3f3051",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Ovis aries",
+"n": 6881
+},
+{
+"f": "sheep-3.svg",
+"node": "Ovis aries",
+"uuid": "fbe25684-0b48-4569-947b-2702822cf5b0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Ovis aries",
+"n": 11294
+}
+],
+"whale": [
+{
+"f": "whale-0.svg",
+"node": "Cetacea",
+"uuid": "e68270c1-3091-4aee-92ae-51341a40e94a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Scott Hartman",
+"specific": "Cetacea",
+"n": 3211
+},
+{
+"f": "whale-1.svg",
+"node": "Cetacea",
+"uuid": "4329f267-5a5c-4fa8-9876-cebdec6f2aad",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Aetiocetus",
+"n": 2604
+},
+{
+"f": "whale-2.svg",
+"node": "Cetacea",
+"uuid": "95a73c63-e7c7-4e81-8e6d-592f647b07bc",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Craig Dylke",
+"specific": "Squalodon",
+"n": 3349
+},
+{
+"f": "whale-3.svg",
+"node": "Cetacea",
+"uuid": "93d5c0be-5e91-4b88-a8be-8e24fd91fd42",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jonathan Pople",
+"specific": "Cetotherium riabinini",
+"n": 1835
+},
+{
+"f": "whale-4.svg",
+"node": "Cetacea",
+"uuid": "fdff3c1b-dd0a-44d5-9fd3-2ecda7939846",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Balaena mysticetus mysticetus",
+"n": 2488
+}
+],
+"artio": [
+{
+"f": "artio-0.svg",
+"node": "Cervidae",
+"uuid": "09e12cc6-4885-402c-95df-f331608e27c1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Caleb M. Gordon",
+"specific": "Odocoileus virginianus",
+"n": 5529
+},
+{
+"f": "artio-1.svg",
+"node": "Cervidae",
+"uuid": "1a8006a1-f578-4dd2-963b-c659208bf9ab",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Capreolus capreolus",
+"n": 6845
+},
+{
+"f": "artio-2.svg",
+"node": "Cervidae",
+"uuid": "22181b5a-bf22-4239-8b56-52b8ec544ccd",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Capreolus pygargus bedfordi",
+"n": 6530
+},
+{
+"f": "artio-3.svg",
+"node": "Cervidae",
+"uuid": "4b474bdd-24e0-428d-b1f0-6d221ffc6367",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Odocoileus virginianus",
+"n": 5969
+},
+{
+"f": "artio-4.svg",
+"node": "Cervidae",
+"uuid": "5294755c-e43a-45b9-84c7-2a7069b6de1d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Odocoileus virginianus",
+"n": 3041
+}
+],
+"horse": [
+{
+"f": "horse-0.svg",
+"node": "Equus",
+"uuid": "9f550f9e-b8df-43c4-9f00-396548507424",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Equus ferus przewalskii",
+"n": 7301
+},
+{
+"f": "horse-1.svg",
+"node": "Equus",
+"uuid": "2adcd232-33de-4f81-9c2a-a0ff6054102d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Andy Wilson",
+"specific": "Equus quagga burchellii",
+"n": 5357
+},
+{
+"f": "horse-2.svg",
+"node": "Equus",
+"uuid": "6f55522e-264a-430a-9d52-f14c31055f3c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kai Caspar",
+"specific": "Equus grevyi",
+"n": 11170
+},
+{
+"f": "horse-3.svg",
+"node": "Equus",
+"uuid": "81caf94e-5cbe-4e5e-8101-545abea2bfc0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Equus quagga",
+"n": 4977
+},
+{
+"f": "horse-4.svg",
+"node": "Equus",
+"uuid": "a31e7527-3203-4233-b0da-c415cc7d1664",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Zimices",
+"specific": "Equus quagga quagga",
+"n": 6640
+}
+],
+"rabbit": [
+{
+"f": "rabbit-0.svg",
+"node": "Leporidae",
+"uuid": "0ca0e9b7-3fad-4824-ba89-e34f9584d00c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Sylvilagus audubonii",
+"n": 5081
+},
+{
+"f": "rabbit-1.svg",
+"node": "Leporidae",
+"uuid": "1e15411c-5394-4a9d-a209-76c8ac0c331d",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Oryctolagus cuniculus",
+"n": 5575
+},
+{
+"f": "rabbit-2.svg",
+"node": "Leporidae",
+"uuid": "ad7d2a9d-ef0d-46f2-895d-7c67bb8e6355",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Ferran Sayol",
+"specific": "Oryctolagus cuniculus",
+"n": 3182
+},
+{
+"f": "rabbit-3.svg",
+"node": "Leporidae",
+"uuid": "b0a5fae3-e901-4406-95a4-cc1df36669a0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Nuralagus rex",
+"n": 9195
+},
+{
+"f": "rabbit-4.svg",
+"node": "Leporidae",
+"uuid": "c3987570-9c82-41b9-bc72-cb5d3de1ff87",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "An Ignorant Atheist",
+"specific": "Oryctolagus",
+"n": 1505
+}
+],
+"marsu": [
+{
+"f": "marsu-0.svg",
+"node": "Macropodidae",
+"uuid": "09d67876-90f7-4db2-a8ca-b786701f4c4e",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kawinwit Kittipalawattanapol",
+"specific": "Thylogale billardierii",
+"n": 3570
+},
+{
+"f": "marsu-1.svg",
+"node": "Macropodidae",
+"uuid": "f1bdb878-bab4-4324-acfb-be8ee9388c9f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lani Mohan",
+"specific": "Petrogale penicillata",
+"n": 3754
+},
+{
+"f": "marsu-2.svg",
+"node": "Macropodidae",
+"uuid": "f7e9f8bd-364a-4511-aa9e-036f0024bdb0",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Florian Pfaff",
+"specific": "Dendrolagus bennettianus",
+"n": 7081
+},
+{
+"f": "marsu-3.svg",
+"node": "Macropodidae",
+"uuid": "0760b69c-2359-4fa0-9425-fb17f060045f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Geoff Shaw",
+"specific": "Notamacropus eugenii",
+"n": 5914
+},
+{
+"f": "marsu-4.svg",
+"node": "Macropodidae",
+"uuid": "0e973fd9-360b-4311-9ffa-29afdf319fe7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Rachel T Mason",
+"specific": "Wallabia bicolor",
+"n": 2864
+}
+],
+"eleph": [
+{
+"f": "eleph-0.svg",
+"node": "Elephantidae",
+"uuid": "a15244a4-ecaa-4891-b870-31e5c8d9b5b3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Primelephas gomphotheroides",
+"n": 10486
+},
+{
+"f": "eleph-1.svg",
+"node": "Elephantidae",
+"uuid": "e6beff81-167d-4882-b86f-24ef9a405835",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Palaeoloxodon antiquus",
+"n": 10003
+},
+{
+"f": "eleph-2.svg",
+"node": "Elephantidae",
+"uuid": "0489d246-d871-494d-987f-7c735a9a8bc0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Evan Hockridge",
+"specific": "Loxodonta cyclotis",
+"n": 3816
+},
+{
+"f": "eleph-3.svg",
+"node": "Elephantidae",
+"uuid": "2a070808-0874-409d-81c0-d0c1995e54bb",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Loxodonta africana",
+"n": 12424
+},
+{
+"f": "eleph-4.svg",
+"node": "Elephantidae",
+"uuid": "47a8b95c-4981-4873-a87a-c51e99f34f63",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "An Ignorant Atheist",
+"specific": "Loxodonta",
+"n": 1977
+}
+],
+"trilo": [
+{
+"f": "trilo-0.svg",
+"node": "Trilobita",
+"uuid": "02020aea-5c46-4f8f-8405-eb0cabe86596",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jagged Fang Designs",
+"specific": "Holmia kjerulfi",
+"n": 12363
+},
+{
+"f": "trilo-1.svg",
+"node": "Trilobita",
+"uuid": "411847f0-d585-42ce-b4c9-682a3b57088f",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Charles Doolittle Walcott (vectorized by T. Michael Keesey)",
+"specific": "Olenellus thompsoni",
+"n": 5870
+},
+{
+"f": "trilo-2.svg",
+"node": "Trilobita",
+"uuid": "3c497a41-4a2c-4165-a1f2-e1d4d898d77c",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Qohelet12",
+"specific": "Oryctocephalus",
+"n": 5355
+},
+{
+"f": "trilo-3.svg",
+"node": "Trilobita",
+"uuid": "66e6d4e7-180d-4771-9092-cf6f87d04bd7",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Bavarilla",
+"n": 2991
+},
+{
+"f": "trilo-4.svg",
+"node": "Trilobita",
+"uuid": "6f063f43-5182-484c-84f0-7256aa151a35",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Neseuretus tristani",
+"n": 14548
+}
+],
+"ammo": [
+{
+"f": "ammo-0.svg",
+"node": "Ammonoidea",
+"uuid": "7f94ad46-8b4d-487c-8e86-f1fb392dcd6f",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Goniatitida",
+"n": 4705
+},
+{
+"f": "ammo-1.svg",
+"node": "Ammonoidea",
+"uuid": "74354cbf-4323-4135-ad94-3064a4b40a69",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Margot Michaud",
+"specific": "Orionoides",
+"n": 5675
+},
+{
+"f": "ammo-2.svg",
+"node": "Ammonoidea",
+"uuid": "ded95120-5357-4349-81ba-3b43b4298217",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Ammonitina",
+"n": 33836
+},
+{
+"f": "ammo-3.svg",
+"node": "Ammonoidea",
+"uuid": "ec569d1e-e4bf-4285-a9dc-7877f587da41",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Ammonitina",
+"n": 38274
+},
+{
+"f": "ammo-4.svg",
+"node": "Ammonoidea",
+"uuid": "8008be3b-c5f6-40c3-8611-2fb4009a200b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "kreidefossilien.de",
+"specific": "Mammites nodosoides",
+"n": 8688
+}
+],
+"dinos": [
+{
+"f": "dinos-0.svg",
+"node": "Tyrannosauridae",
+"uuid": "02e30c15-3233-449b-a623-85314f79e870",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Craig Dylke",
+"specific": "Albertosaurus sarcophagus",
+"n": 4660
+},
+{
+"f": "dinos-1.svg",
+"node": "Tyrannosauridae",
+"uuid": "d7da9be9-fad6-4683-bf5e-bf7c951ee92c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Craig Dylke",
+"specific": "Albertosaurus libratus",
+"n": 4691
+},
+{
+"f": "dinos-2.svg",
+"node": "Tyrannosauridae",
+"uuid": "ea905e0c-441e-4b40-92f8-131512b056a5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Tasman Dixon",
+"specific": "Albertosaurus libratus",
+"n": 28599
+},
+{
+"f": "dinos-3.svg",
+"node": "Tyrannosauridae",
+"uuid": "042d43da-f7d5-409f-bfd0-1ab3763e926c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Dean Schnabel",
+"specific": "Daspletosaurus degrootorum",
+"n": 4372
+},
+{
+"f": "dinos-4.svg",
+"node": "Tyrannosauridae",
+"uuid": "10a92799-7fb6-44cb-aaca-7077382fa16c",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jagged Fang Designs",
+"specific": "Daspletosaurus torosus",
+"n": 9717
+}
+],
+"crin": [
+{
+"f": "crin-0.svg",
+"node": "Crinoidea",
+"uuid": "e677d575-5d8f-492c-b0f1-12505f915b51",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "National Parks Gallery (original)",
+"specific": "Pycnocrinus multibrachialis",
+"n": 31079
+},
+{
+"f": "crin-1.svg",
+"node": "Crinoidea",
+"uuid": "c9233832-fc86-4c91-9485-023ae8ecbbb8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Neocrinus decorus",
+"n": 31797
+},
+{
+"f": "crin-2.svg",
+"node": "Crinoidea",
+"uuid": "ab36081a-9d02-4d3a-9f18-feaddb440302",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Lauren Sumner-Rooney",
+"specific": "Encrinida",
+"n": 12999
+},
+{
+"f": "crin-3.svg",
+"node": "Crinoidea",
+"uuid": "c3888c95-a1b2-49d7-905b-fd064f13441a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Antedon bifida",
+"n": 68129
+}
+],
+"brach": [
+{
+"f": "brach-0.svg",
+"node": "Brachiopoda",
+"uuid": "80639d7b-0856-45c1-ab44-7f075accda89",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Lingula",
+"n": 10166
+},
+{
+"f": "brach-1.svg",
+"node": "Brachiopoda",
+"uuid": "9df626b5-5d9f-4603-a378-779ffbfe45b6",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Riccardo Percudani",
+"specific": "Lingula anatina",
+"n": 3883
+},
+{
+"f": "brach-2.svg",
+"node": "Brachiopoda",
+"uuid": "d10b5c70-a467-4fec-a7cc-2b6a4eb05fd3",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Lingula anatina",
+"n": 8807
+},
+{
+"f": "brach-3.svg",
+"node": "Brachiopoda",
+"uuid": "350e14ba-b1b6-4458-b59c-8f4eed0dc200",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Matthew E. Clapham",
+"specific": "Echinauris",
+"n": 4858
+},
+{
+"f": "brach-4.svg",
+"node": "Brachiopoda",
+"uuid": "c0daf6f8-876d-4b61-98ad-fc8cde084841",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "TaraTaylorDesign",
+"specific": "Neoarticulata",
+"n": 1905
+}
+],
+"eurypt": [
+{
+"f": "eurypt-0.svg",
+"node": "Eurypterida",
+"uuid": "814cfc48-6286-40d0-bd7d-70fbb74d78c6",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Kiaeropterus",
+"n": 9578
+},
+{
+"f": "eurypt-1.svg",
+"node": "Eurypterida",
+"uuid": "377ffecb-26c3-41e3-ad09-392239ed4fd1",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Stoermeropterus conicus",
+"n": 9477
+},
+{
+"f": "eurypt-2.svg",
+"node": "Eurypterida",
+"uuid": "d3af4907-c1ee-4fff-85a8-5e57da390ece",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Onychopterella kokomoensis",
+"n": 8429
+},
+{
+"f": "eurypt-3.svg",
+"node": "Eurypterida",
+"uuid": "24783bc6-2aa1-4827-a41a-09a37d6fdd5a",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Hardieopterus",
+"n": 9090
+},
+{
+"f": "eurypt-4.svg",
+"node": "Eurypterida",
+"uuid": "5fe99032-c683-4fab-b92a-e935a0429fbf",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Drepanopterus pentlandicus",
+"n": 9930
+}
+],
+"placo": [
+{
+"f": "placo-0.svg",
+"node": "Placodermi",
+"uuid": "5ac3e6ad-bb40-4917-8cfd-810e4e3ba434",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Coombs",
+"specific": "Bothriolepis canadensis",
+"n": 3082
+},
+{
+"f": "placo-1.svg",
+"node": "Placodermi",
+"uuid": "d2786a28-4610-4e4e-8036-090a0ea3a450",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Actinolepididae",
+"n": 2791
+},
+{
+"f": "placo-2.svg",
+"node": "Placodermi",
+"uuid": "6d1e7c49-964c-4a06-99bb-88954ee0b419",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": null,
+"specific": "Entelognathus primordialis",
+"n": 5029
+},
+{
+"f": "placo-3.svg",
+"node": "Placodermi",
+"uuid": "db19e645-0508-41fe-a78d-a2f59dd0b5a8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Ptomacanthus anglicus",
+"n": 3010
+},
+{
+"f": "placo-4.svg",
+"node": "Placodermi",
+"uuid": "ca546206-4ace-4992-aae5-d527ea1f864b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jane Reeves",
+"specific": "Palaeospondylus gunni",
+"n": 2907
+}
+],
+"sauro": [
+{
+"f": "sauro-0.svg",
+"node": "Sauropoda",
+"uuid": "2aef7918-8f7a-4b62-82e3-e88b8969d4a5",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Michael P. Taylor",
+"specific": "Cetiosaurus oxoniensis",
+"n": 8974
+},
+{
+"f": "sauro-1.svg",
+"node": "Sauropoda",
+"uuid": "b94be3d0-8014-4e9d-8117-cf833a13cc79",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "T. Michael Keesey",
+"specific": "Patagosaurus fariasi",
+"n": 5622
+},
+{
+"f": "sauro-2.svg",
+"node": "Sauropoda",
+"uuid": "16ad691d-484a-40ed-8045-12ba5baf0b28",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jagged Fang Designs",
+"specific": "Omeisaurus tianfuensis",
+"n": 7591
+},
+{
+"f": "sauro-3.svg",
+"node": "Sauropoda",
+"uuid": "2a942a3d-4a0c-423c-b32e-935db7d3ba93",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jagged Fang Designs",
+"specific": "Xinjiangtitan shanshanesis",
+"n": 10543
+},
+{
+"f": "sauro-4.svg",
+"node": "Sauropoda",
+"uuid": "82af16f5-3a45-4de5-93c6-0fc71d50d0b2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jagged Fang Designs",
+"specific": "Omeisaurus tianfuensis",
+"n": 8151
+}
+],
+"ptero": [
+{
+"f": "ptero-0.svg",
+"node": "Pterosauria",
+"uuid": "7e3a67f8-791f-4926-9a92-9bdcecdd88c8",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Tasman Dixon",
+"specific": "Peteinosaurus zambellii",
+"n": 7233
+},
+{
+"f": "ptero-1.svg",
+"node": "Pterosauria",
+"uuid": "bb56d24a-c7a5-4ca8-90e7-7e02df3d09f2",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Tasman Dixon",
+"specific": "Peteinosaurus zambellii",
+"n": 43270
+},
+{
+"f": "ptero-2.svg",
+"node": "Pterosauria",
+"uuid": "57a2993f-abb7-403d-915f-c939a02a2429",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Steven Traver",
+"specific": "Eudimorphodon ranzii",
+"n": 4262
+},
+{
+"f": "ptero-3.svg",
+"node": "Pterosauria",
+"uuid": "329a7dc2-5da9-4996-a91f-92d778ca2f91",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "Dmitry Bogdanov",
+"specific": "Rhamphorhynchus muensteri",
+"n": 4871
+},
+{
+"f": "ptero-4.svg",
+"node": "Pterosauria",
+"uuid": "b20f93be-e13e-4d49-b9ab-2accf45caa6b",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Dean Schnabel",
+"specific": "Scaphognathus crassirostris",
+"n": 4881
+}
+],
+"ichthy": [
+{
+"f": "ichthy-0.svg",
+"node": "Ichthyosauria",
+"uuid": "4e1293df-35a1-44ed-b8df-45a9215c63cb",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": null,
+"specific": "Thalattoarchon saurophagis",
+"n": 1999
+},
+{
+"f": "ichthy-1.svg",
+"node": "Ichthyosauria",
+"uuid": "0cee34c2-c41f-48ee-a0a2-edb21864dac4",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Davide Vecchio",
+"specific": "Besanosaurus leptorhynchus",
+"n": 2546
+},
+{
+"f": "ichthy-2.svg",
+"node": "Ichthyosauria",
+"uuid": "1e114c27-b197-4177-99ef-ba320ad742ee",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jonathan Pople",
+"specific": "Besanosaurus leptorhynchus",
+"n": 2381
+},
+{
+"f": "ichthy-3.svg",
+"node": "Ichthyosauria",
+"uuid": "37684912-714b-473e-9aba-5d48add6c8da",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Shonisaurus popularis",
+"n": 9406
+},
+{
+"f": "ichthy-4.svg",
+"node": "Ichthyosauria",
+"uuid": "447bec69-acdf-473c-8df7-4f2f79040bd0",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Jagged Fang Designs",
+"specific": "Ichthyosaurus communis",
+"n": 3885
+}
+],
+"mammo": [
+{
+"f": "mammo-0.svg",
+"node": "Mammuthus",
+"uuid": "3866663c-e4ac-426f-b1cc-0f73955d0ed6",
+"lic": "https://creativecommons.org/publicdomain/mark/1.0/",
+"by": "U.S. National Park Service (vectorized by William Gearty)",
+"specific": "Mammuthus columbi",
+"n": 5068
+},
+{
+"f": "mammo-1.svg",
+"node": "Mammuthus",
+"uuid": "6f0acd79-1f7d-402f-8679-dc3036b1a504",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Amy Beauvois",
+"specific": "Mammuthus primigenius",
+"n": 32558
+},
+{
+"f": "mammo-2.svg",
+"node": "Mammuthus",
+"uuid": "e9ea8595-730d-47cc-b0d0-78d186d91bcd",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "artrociraptor",
+"specific": "Mammuthus primigenius",
+"n": 10157
+},
+{
+"f": "mammo-3.svg",
+"node": "Mammuthus",
+"uuid": "f39f0aa9-97f1-4982-976c-07ffb78a4682",
+"lic": "https://creativecommons.org/publicdomain/zero/1.0/",
+"by": "Kamil S. Jaron",
+"specific": "Mammuthus primigenius",
+"n": 14643
+}
+]
+}
